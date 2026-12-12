@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing cache
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large downloaded model weights (auto-downloaded when running)
+models/*.pt
+models/*.onnx
+
+# Large raw/output videos and temporary phase preview images
+input/*.mp4
+input/*.avi
+input/*.mkv
+output/*.mp4
+output/*.avi
+output/phase*.jpg
+!output/phase13_overlay_preview.jpg

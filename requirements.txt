@@ -1,0 +1,18 @@
+# Core Computer Vision & Numerical Libraries
+numpy>=2.0.0
+opencv-python>=4.9.0
+imageio-ffmpeg>=0.5.1
+PyYAML>=6.0.1
+
+# Deep Learning & Object Detection / Pose Estimation
+# Note: On CPU-only Windows systems, install torch & torchvision first from:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.2.0
+
+# Tracking Assignment Solver (used by ByteTrack)
+lap>=0.5.12
+
+# Automated Testing
+pytest>=8.0.0

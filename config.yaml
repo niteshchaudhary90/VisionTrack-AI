@@ -1,0 +1,57 @@
+# Configuration for AI/ML Computer Vision & Behavior Analytics Pipeline
+
+video:
+  input_path: "input/video.mp4"
+  output_video_path: "output/annotated_video.mp4"
+  resize_width: 720          # Normalize any HD/4K input to 720px width (no-op for native 720x404)
+  frame_skip: 4              # Process every 4th frame (59.94 FPS -> ~15.0 FPS effective CCTV rate)
+  max_frames: null           # Optional limit for quick testing (null = full video)
+
+detection:
+  model_path: "models/yolov8n.pt"
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  device: "cpu"              # "cpu" or "cuda"
+  imgsz: 640                 # Inference input image size
+
+tracking:
+  tracker_type: "bytetrack"
+  track_high_thresh: 0.45    # High-confidence threshold for primary association
+  track_low_thresh: 0.15     # Low-confidence threshold for occlusion recovery
+  new_track_thresh: 0.50
+  track_buffer: 45           # Frames to keep lost track alive during brief occlusion
+  match_thresh: 0.80
+  fuse_score: true           # Fuse detection confidence with IoU cost during matching
+  trajectory_max_len: 30     # Number of historical center points to draw in trail
+
+zones:
+  # Calibrated for 720x404 CCTV perspective (auto-scales to any video resolution)
+  - name: "Zone A - Gaming Table"
+    color: [0, 255, 255]     # BGR Yellow
+    points:
+      - [20, 100]
+      - [300, 100]
+      - [250, 404]
+      - [5, 404]
+  - name: "Zone B - Cashier / Restricted"
+    color: [0, 140, 255]     # BGR Orange-Red
+    points:
+      - [330, 105]
+      - [670, 105]
+      - [700, 404]
+      - [370, 404]
+
+behavior:
+  pose_model_path: "models/yolov8n-pose.pt"
+  pose_confidence: 0.30
+  pose_imgsz: 480                  # 480 gives ~2.45x faster CPU pose inference than 640
+  pose_interval: 1                 # Run pose every N processed frames (1 = every frame)
+  keypoint_min_conf: 0.35
+  loitering_threshold_sec: 15.0    # Configurable loitering duration in seconds
+  walking_speed_px_per_sec: 25.0   # Minimum movement speed to classify as Walking
+  hand_raise_margin_px: 10.0       # Wrist higher than shoulder threshold
+
+logging:
+  events_json_path: "output/events.json"
+  events_csv_path: "output/events.csv"
+  log_interval_sec: 1.0            # Minimum interval between repeated behavior state logs per track
