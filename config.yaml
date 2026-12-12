@@ -29,17 +29,17 @@ zones:
   - name: "Zone A - Gaming Table"
     color: [0, 255, 255]     # BGR Yellow
     points:
-      - [20, 100]
-      - [300, 100]
-      - [250, 404]
-      - [5, 404]
+      - [15, 100]
+      - [280, 100]
+      - [280, 404]
+      - [15, 404]
   - name: "Zone B - Cashier / Restricted"
     color: [0, 140, 255]     # BGR Orange-Red
     points:
-      - [330, 105]
-      - [670, 105]
+      - [330, 100]
+      - [700, 100]
       - [700, 404]
-      - [370, 404]
+      - [330, 404]
 
 behavior:
   pose_model_path: "models/yolov8n-pose.pt"

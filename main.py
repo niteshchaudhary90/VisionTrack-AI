@@ -1,6 +1,8 @@
 """End-to-end Computer Vision & Behavior Analytics pipeline entrypoint."""
 
 import argparse
+import ctypes
+from ctypes import wintypes
 from pathlib import Path
 import subprocess
 import sys
@@ -9,6 +11,8 @@ from typing import Any
 
 import cv2
 import numpy as np
+
+PREVIEW_WINDOW_NAME = "VisionTrack AI - Live Behavior Analytics (Press Q to quit)"
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 if str(PROJECT_ROOT) not in sys.path:
@@ -186,6 +190,67 @@ def _transcode_to_h264(video_path: Path) -> bool:
     return False
 
 
+def _get_work_area() -> tuple[int, int, int, int]:
+    """Return usable desktop work area (left, top, right, bottom) in logical pixels."""
+    if sys.platform == "win32":
+        try:
+            rect = wintypes.RECT()
+            # SPI_GETWORKAREA = 0x0030 excludes taskbar in OpenCV's DPI-unaware coordinate space.
+            if ctypes.windll.user32.SystemParametersInfoW(0x0030, 0, ctypes.byref(rect), 0):
+                w = rect.right - rect.left
+                h = rect.bottom - rect.top
+                if w > 0 and h > 0:
+                    return int(rect.left), int(rect.top), int(rect.right), int(rect.bottom)
+        except Exception:
+            pass
+    return 0, 0, 1280, 720
+
+
+def compute_fitted_preview_geometry(
+    frame_w: int,
+    frame_h: int,
+    work_area: tuple[int, int, int, int] | None = None,
+) -> tuple[int, int, int, int]:
+    """Scale preview window proportionally so titlebar and borders never overflow the screen."""
+    left, top, right, bottom = work_area or _get_work_area()
+    work_w = max(320, right - left)
+    work_h = max(240, bottom - top)
+
+    # Reserve room for Windows titlebar, window borders, and comfortable visual margins.
+    max_w = max(320, int((work_w - 60) * 0.90))
+    max_h = max(240, int((work_h - 80) * 0.92))
+
+    scale = min(1.0, max_w / max(1, float(frame_w)), max_h / max(1, float(frame_h)))
+    disp_w = max(1, int(round(frame_w * scale)))
+    disp_h = max(1, int(round(frame_h * scale)))
+
+    pos_x = left + max(12, (work_w - disp_w) // 2)
+    pos_y = top + max(12, (work_h - disp_h - 40) // 2)
+    return disp_w, disp_h, pos_x, pos_y
+
+
+def _show_fitted_preview(
+    window_name: str,
+    frame: np.ndarray,
+    window_initialized: bool,
+    wait_ms: int = 1,
+) -> tuple[bool, int]:
+    """Display frame inside a resizable preview window fitted cleanly within desktop bounds."""
+    if not window_initialized:
+        cv2.namedWindow(window_name, cv2.WINDOW_NORMAL | cv2.WINDOW_KEEPRATIO)
+
+    cv2.imshow(window_name, frame)
+
+    if not window_initialized:
+        fh, fw = frame.shape[:2]
+        disp_w, disp_h, pos_x, pos_y = compute_fitted_preview_geometry(fw, fh)
+        cv2.resizeWindow(window_name, disp_w, disp_h)
+        cv2.moveWindow(window_name, pos_x, pos_y)
+
+    key = cv2.waitKey(max(1, int(wait_ms))) & 0xFF
+    return True, key
+
+
 def _resolve_video_source(source: str | int) -> tuple[str | int, bool]:
     """Parse video source path, webcam index ('0'), or RTSP/HTTP live stream URL."""
     if isinstance(source, int):
@@ -209,6 +274,7 @@ def run_pipeline(
     save_output: bool = True,
     fast_mode: bool = False,
     crowded_mode: bool = False,
+    realtime_mode: bool | None = None,
 ) -> dict[str, Any]:
     """Execute the detection, tracking, zone analytics, behavior, logging, and video pipeline."""
     cfg = load_config(config_path)
@@ -284,16 +350,35 @@ def run_pipeline(
     writer: cv2.VideoWriter | None = None
     output_fps = input_fps / float(frame_skip)
 
+    # Keep saved MP4 output deterministic; default to 1.0x real-time sync during live --show --no-save previews.
+    use_realtime_sync = (
+        not is_live_stream
+        and not save_output
+        and (show_preview if realtime_mode is None else bool(realtime_mode))
+    )
+
     processed_frames = 0
     fps_samples: list[float] = []
     last_video_t = 0.0
     preview_frame_saved = False
     zones_scaled = False
+    preview_window_ready = False
+    playback_start: float | None = None
     wall_start = time.perf_counter()
     raw_idx = start_frame
 
     try:
         while True:
+            if use_realtime_sync and playback_start is not None:
+                elapsed_wall = time.perf_counter() - playback_start
+                target_raw_idx = start_frame + int(round(elapsed_wall * input_fps))
+                if end_frame is not None:
+                    target_raw_idx = min(target_raw_idx, end_frame)
+                while raw_idx < target_raw_idx:
+                    if not cap.grab():
+                        break
+                    raw_idx += 1
+
             if end_frame is not None and raw_idx >= end_frame:
                 break
             ok, raw_frame = cap.read()
@@ -302,7 +387,7 @@ def run_pipeline(
 
             curr_idx = raw_idx
             raw_idx += 1
-            if (curr_idx - start_frame) % frame_skip != 0:
+            if not use_realtime_sync and (curr_idx - start_frame) % frame_skip != 0:
                 continue
             if cfg_max_frames is not None and processed_frames >= int(cfg_max_frames):
                 break
@@ -355,14 +440,25 @@ def run_pipeline(
             if writer is not None:
                 writer.write(annotated)
             processed_frames += 1
+            if use_realtime_sync and playback_start is None:
+                playback_start = time.perf_counter()
 
             if save_output and not preview_frame_saved and len(tracks) >= 4 and video_t >= 2.0:
                 cv2.imwrite(str(output_video_path.parent / "phase13_overlay_preview.jpg"), annotated)
                 preview_frame_saved = True
 
             if show_preview:
-                cv2.imshow("VisionTrack AI - Live Behavior Analytics (Press Q to quit)", annotated)
-                key = cv2.waitKey(1) & 0xFF
+                wait_ms = 1
+                if use_realtime_sync and playback_start is not None:
+                    ahead_sec = video_t - (time.perf_counter() - playback_start)
+                    if ahead_sec > 0.002:
+                        wait_ms = min(500, max(1, int(round(ahead_sec * 1000.0))))
+                preview_window_ready, key = _show_fitted_preview(
+                    PREVIEW_WINDOW_NAME,
+                    annotated,
+                    preview_window_ready,
+                    wait_ms=wait_ms,
+                )
                 if key in (ord("q"), ord("Q"), 27):
                     break
     finally:
@@ -391,7 +487,11 @@ def run_pipeline(
         "events_csv_path": str(csv_path) if csv_path else "Not saved (--no-save)",
         "processed_frames": processed_frames,
         "output_video_fps": round(output_fps, 2),
-        "output_duration_sec": round(last_video_t, 2) if is_live_stream else (round(processed_frames / output_fps, 2) if output_fps > 0 else 0.0),
+        "output_duration_sec": (
+            round(last_video_t, 2)
+            if (is_live_stream or use_realtime_sync)
+            else (round(processed_frames / output_fps, 2) if output_fps > 0 else 0.0)
+        ),
         "wall_time_sec": round(total_wall_sec, 2),
         "avg_pipeline_fps": round(avg_fps, 2),
         "unique_track_ids": sorted(tracker.seen_track_ids),
@@ -414,12 +514,15 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--no-save", action="store_true", help="Run live preview without overwriting output files")
     parser.add_argument("--fast", action="store_true", help="Use fast CPU profile (det=480, pose=480, interval=2)")
     parser.add_argument("--crowded", action="store_true", help="High-recall mode for dense wide-room CCTV (det=960, lower ByteTrack thresh)")
+    parser.add_argument("--realtime", action="store_true", help="Force 1.0x real-time pacing during live --show --no-save preview")
+    parser.add_argument("--no-realtime", action="store_true", help="Disable 1.0x pacing and step through every selected frame sequentially")
     return parser.parse_args()
 
 
 if __name__ == "__main__":
     args = parse_args()
     is_live_arg = args.source is not None and _resolve_video_source(args.source)[1]
+    realtime_opt = False if args.no_realtime else (True if args.realtime else None)
     summary = run_pipeline(
         config_path=args.config,
         source_override=args.source,
@@ -432,6 +535,7 @@ if __name__ == "__main__":
         save_output=not args.no_save,
         fast_mode=args.fast,
         crowded_mode=args.crowded,
+        realtime_mode=realtime_opt,
     )
     print("=== Pipeline Execution Summary ===")
     for k, v in summary.items():

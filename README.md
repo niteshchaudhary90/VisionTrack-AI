@@ -96,7 +96,7 @@ VisionTrack AI/
 │
 └── tests/
     ├── __init__.py
-    └── test_phase1_env.py ... test_phase14_performance.py  (50 automated tests)
+    └── test_phase1_env.py ... test_phase14_performance.py  (52 automated tests)
 ```
 
 ---
@@ -131,7 +131,7 @@ pip install -r requirements.txt
 # Default 52-second demo clip (t=8s..60s) -> output/annotated_video.mp4 + events.json/csv
 python main.py --start-sec 8 --duration-sec 52
 
-# Optional: watch live OpenCV preview window without overwriting output files (--fast = ~7.8 FPS CPU mode)
+# Optional: watch live screen-fitted OpenCV preview at 1.0x real-time speed without overwriting files
 python main.py --start-sec 8 --duration-sec 52 --show --fast --no-save
 
 # Optional: high-recall mode for dense wide-room / seated casino CCTV (imgsz=960, lower ByteTrack thresh)
@@ -151,7 +151,7 @@ python zone_analytics.py        # Preview polygon zones, dwell timers & trajecto
 python behavior.py              # Test pose estimation, actions & 15s loitering trigger
 python event_logger.py          # Test JSON/CSV export on sample window
 python utils\benchmark.py       # Measure per-module latency, FPS & RAM on current hardware
-pytest -v tests\                # Run all 50 automated unit & integration tests
+pytest -v tests\                # Run all 52 automated unit & integration tests
 ```
 
 ---
@@ -222,7 +222,7 @@ All measurements were recorded directly on the development machine using `utils/
 **End-to-End 52-Second Demo Execution (`main.py --start-sec 8 --duration-sec 52`, Config A):**
 - Processed `780` frames (`frame_skip = 4`, output `14.985 FPS`, `52.05s` duration) in `159.09s` wall time (**`4.90 FPS` average**).
 - Assigned `8` unique Track IDs across the 52s crowded feed and logged `306` structured events (`Zone Enter: 8`, `Zone Exit: 8`, `Standing: 85`, `Walking: 62`, `Sitting / Crouching: 30`, `Reaching / Hand Raised: 30`, `Loitering: 83`).
-- **Automated Test Verification:** `pytest -v tests\` passed **`50 / 50`** tests.
+- **Automated Test Verification:** `pytest -v tests\` passed **`52 / 52`** tests.
 
 ---
 

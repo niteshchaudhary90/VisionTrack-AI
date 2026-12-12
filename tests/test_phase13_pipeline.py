@@ -11,7 +11,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from event_logger import REQUIRED_EVENT_FIELDS
-from main import _resolve_video_source, run_pipeline
+from main import _resolve_video_source, compute_fitted_preview_geometry, run_pipeline
 from utils.helpers import inspect_video, load_config
 
 
@@ -126,3 +126,45 @@ def test_end_to_end_pipeline_creates_annotated_video_and_logs(tmp_path):
     with open(test_csv, "r", encoding="utf-8") as fc:
         csv_rows = list(csv.DictReader(fc))
     assert len(csv_rows) == len(json_data)
+
+
+def test_preview_geometry_fits_inside_laptop_screen():
+    """Verify oversized CCTV frames scale down inside usable desktop bounds without clipping."""
+    work_area = (0, 0, 1280, 680)
+    # Oversized 4:3 casino feed (1112x834) and 16:9 HD mall feed (1280x720)
+    for fw, fh in [(1112, 834), (1280, 720), (1920, 1080)]:
+        disp_w, disp_h, pos_x, pos_y = compute_fitted_preview_geometry(fw, fh, work_area=work_area)
+        assert 0 < disp_w <= 1280
+        assert 0 < disp_h <= 640
+        assert pos_x >= 0 and (pos_x + disp_w) <= 1280
+        assert pos_y >= 0 and (pos_y + disp_h) <= 680
+        assert round(disp_w / disp_h, 2) == round(fw / fh, 2)
+
+    # Already compact 720x404 feed stays 1:1 without upscaling
+    disp_w, disp_h, pos_x, pos_y = compute_fitted_preview_geometry(720, 404, work_area=work_area)
+    assert (disp_w, disp_h) == (720, 404)
+    assert (pos_x + disp_w) <= 1280 and (pos_y + disp_h) <= 680
+
+
+def test_realtime_sync_keeps_natural_clip_speed(tmp_path):
+    """Verify realtime_mode=True runs a 4-second clip near 1.0x wall-clock speed without saving."""
+    base_cfg = load_config(PROJECT_ROOT / "config.yaml")
+    base_cfg["video"]["input_path"] = str(PROJECT_ROOT / base_cfg["video"]["input_path"])
+    base_cfg["detection"]["model_path"] = str(PROJECT_ROOT / base_cfg["detection"]["model_path"])
+    base_cfg["behavior"]["pose_model_path"] = str(PROJECT_ROOT / base_cfg["behavior"]["pose_model_path"])
+
+    cfg_path = tmp_path / "rt_cfg.yaml"
+    with open(cfg_path, "w", encoding="utf-8") as f:
+        yaml.safe_dump(base_cfg, f)
+
+    summary = run_pipeline(
+        config_path=cfg_path,
+        start_sec=8.0,
+        duration_sec=4.0,
+        save_output=False,
+        fast_mode=True,
+        realtime_mode=True,
+    )
+    assert 3.0 <= summary["output_duration_sec"] <= 4.1
+    assert summary["wall_time_sec"] <= 7.5
+    assert summary["processed_frames"] >= 5
