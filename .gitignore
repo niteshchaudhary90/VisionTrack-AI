@@ -22,11 +22,6 @@ Thumbs.db
 models/*.pt
 models/*.onnx
 
-# Large raw/output videos and temporary phase preview images
-input/*.mp4
-input/*.avi
-input/*.mkv
-output/*.mp4
-output/*.avi
+
 output/phase*.jpg
 !output/phase13_overlay_preview.jpg
