@@ -1,307 +1,310 @@
 timestamp,track_id,zone,action,dwell_time_sec,event_category
-00:00:01.27,2,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
-00:00:01.27,2,Zone B - Cashier / Restricted,Standing,0.0,behavior
-00:00:01.53,2,Zone B - Cashier / Restricted,Walking,0.27,behavior
-00:00:02.27,2,Zone B - Cashier / Restricted,Standing,1.0,behavior
-00:00:02.67,2,Zone B - Cashier / Restricted,Sitting / Crouching,1.4,behavior
-00:00:02.94,2,Zone B - Cashier / Restricted,Walking,1.67,behavior
-00:00:03.94,3,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
-00:00:03.94,2,Zone B - Cashier / Restricted,Walking,2.67,behavior
-00:00:03.94,3,Zone B - Cashier / Restricted,Standing,0.0,behavior
-00:00:04.20,2,Zone B - Cashier / Restricted,Standing,2.94,behavior
-00:00:04.20,3,Zone B - Cashier / Restricted,Walking,0.27,behavior
-00:00:04.47,3,Zone B - Cashier / Restricted,Standing,0.53,behavior
-00:00:04.74,3,Zone B - Cashier / Restricted,Walking,0.8,behavior
-00:00:04.87,2,Zone B - Cashier / Restricted,Walking,3.6,behavior
-00:00:05.21,3,Zone B - Cashier / Restricted,Standing,1.27,behavior
-00:00:05.47,3,Zone B - Cashier / Restricted,Walking,1.53,behavior
-00:00:05.67,2,Zone B - Cashier / Restricted,Reaching / Hand Raised,4.4,behavior
-00:00:06.14,3,Zone B - Cashier / Restricted,Standing,2.2,behavior
-00:00:06.67,2,Zone B - Cashier / Restricted,Reaching / Hand Raised,5.41,behavior
-00:00:07.14,3,Zone B - Cashier / Restricted,Standing,3.2,behavior
-00:00:07.41,2,Zone B - Cashier / Restricted,Standing,6.14,behavior
-00:00:07.41,3,Zone B - Cashier / Restricted,Walking,3.47,behavior
-00:00:07.67,2,Zone B - Cashier / Restricted,Reaching / Hand Raised,6.41,behavior
-00:00:07.74,3,Zone B - Cashier / Restricted,Standing,3.8,behavior
-00:00:08.34,3,Zone B - Cashier / Restricted,Walking,4.4,behavior
-00:00:08.41,5,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
-00:00:08.41,5,Zone B - Cashier / Restricted,Standing,0.0,behavior
-00:00:08.48,2,Zone B - Cashier / Restricted,Walking,7.21,behavior
-00:00:08.68,5,Zone B - Cashier / Restricted,Walking,0.27,behavior
-00:00:09.01,2,Zone B - Cashier / Restricted,Standing,7.74,behavior
-00:00:09.08,5,Zone B - Cashier / Restricted,Standing,0.67,behavior
-00:00:09.41,2,Zone B - Cashier / Restricted,Walking,8.14,behavior
-00:00:09.48,5,Zone B - Cashier / Restricted,Walking,1.07,behavior
-00:00:09.68,2,Zone B - Cashier / Restricted,Standing,8.41,behavior
-00:00:09.74,3,Zone B - Cashier / Restricted,Standing,5.81,behavior
-00:00:10.01,2,Zone B - Cashier / Restricted,Walking,8.74,behavior
-00:00:10.01,5,Zone B - Cashier / Restricted,Sitting / Crouching,1.6,behavior
-00:00:10.08,3,Zone B - Cashier / Restricted,Walking,6.14,behavior
-00:00:10.41,5,Zone B - Cashier / Restricted,Standing,2.0,behavior
-00:00:10.54,2,Zone B - Cashier / Restricted,Standing,9.28,behavior
-00:00:10.74,3,Zone B - Cashier / Restricted,Standing,6.81,behavior
-00:00:10.81,2,Zone B - Cashier / Restricted,Walking,9.54,behavior
-00:00:10.94,5,Zone B - Cashier / Restricted,Walking,2.54,behavior
-00:00:11.01,3,Zone B - Cashier / Restricted,Walking,7.07,behavior
-00:00:11.34,2,Zone B - Cashier / Restricted,Standing,10.08,behavior
-00:00:11.54,3,Zone B - Cashier / Restricted,Standing,7.61,behavior
-00:00:11.61,2,Zone B - Cashier / Restricted,Walking,10.34,behavior
-00:00:11.61,5,Zone B - Cashier / Restricted,Standing,3.2,behavior
-00:00:12.21,5,Zone B - Cashier / Restricted,Sitting / Crouching,3.8,behavior
-00:00:12.35,3,Zone B - Cashier / Restricted,Walking,8.41,behavior
-00:00:12.61,2,Zone B - Cashier / Restricted,Walking,11.34,behavior
-00:00:12.88,3,Zone B - Cashier / Restricted,Standing,8.94,behavior
-00:00:12.95,5,Zone B - Cashier / Restricted,Standing,4.54,behavior
-00:00:13.01,2,Zone B - Cashier / Restricted,Standing,11.75,behavior
-00:00:13.28,3,Zone B - Cashier / Restricted,Walking,9.34,behavior
-00:00:13.55,3,Zone B - Cashier / Restricted,Standing,9.61,behavior
-00:00:13.55,5,Zone B - Cashier / Restricted,Sitting / Crouching,5.14,behavior
-00:00:13.81,3,Zone B - Cashier / Restricted,Walking,9.88,behavior
-00:00:13.81,5,Zone B - Cashier / Restricted,Standing,5.41,behavior
-00:00:14.01,2,Zone B - Cashier / Restricted,Walking,12.75,behavior
-00:00:14.55,3,Zone B - Cashier / Restricted,Standing,10.61,behavior
-00:00:14.81,5,Zone B - Cashier / Restricted,Standing,6.41,behavior
-00:00:15.02,2,Zone B - Cashier / Restricted,Walking,13.75,behavior
-00:00:15.28,2,Zone B - Cashier / Restricted,Standing,14.01,behavior
-00:00:15.35,3,Zone B - Cashier / Restricted,Walking,11.41,behavior
-00:00:15.82,5,Zone B - Cashier / Restricted,Standing,7.41,behavior
-00:00:15.88,2,Zone B - Cashier / Restricted,Walking,14.61,behavior
-00:00:16.28,2,Zone B - Cashier / Restricted,Loitering,15.01,loitering_alert
-00:00:16.35,3,Zone B - Cashier / Restricted,Walking,12.41,behavior
-00:00:16.82,5,Zone B - Cashier / Restricted,Standing,8.41,behavior
-00:00:17.02,3,Zone B - Cashier / Restricted,Standing,13.08,behavior
-00:00:17.35,3,Zone B - Cashier / Restricted,Walking,13.41,behavior
-00:00:17.82,5,Zone B - Cashier / Restricted,Standing,9.41,behavior
-00:00:16.48,2,Zone B - Cashier / Restricted,Zone Exit,15.22,zone_transition
-00:00:18.08,6,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
-00:00:18.08,7,Zone A - Gaming Table,Zone Enter,0.0,zone_transition
-00:00:18.08,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,14.15,behavior
-00:00:18.08,6,Zone B - Cashier / Restricted,Standing,0.0,behavior
-00:00:18.08,7,Zone A - Gaming Table,Standing,0.0,behavior
-00:00:18.35,6,Zone B - Cashier / Restricted,Walking,0.27,behavior
-00:00:18.35,7,Zone A - Gaming Table,Walking,0.27,behavior
-00:00:18.49,5,Zone B - Cashier / Restricted,Sitting / Crouching,10.08,behavior
-00:00:18.75,5,Zone B - Cashier / Restricted,Walking,10.34,behavior
-00:00:18.82,7,Zone A - Gaming Table,Standing,0.73,behavior
-00:00:18.89,6,Zone B - Cashier / Restricted,Standing,0.8,behavior
-00:00:18.95,3,Zone B - Cashier / Restricted,Loitering,15.02,loitering_alert
-00:00:19.02,5,Zone B - Cashier / Restricted,Sitting / Crouching,10.61,behavior
-00:00:19.09,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,15.15,behavior
-00:00:19.69,5,Zone B - Cashier / Restricted,Standing,11.28,behavior
-00:00:19.82,7,Zone A - Gaming Table,Standing,1.74,behavior
-00:00:19.89,6,Zone B - Cashier / Restricted,Standing,1.8,behavior
+00:00:01.33,1,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
+00:00:01.33,1,Zone B - Cashier / Restricted,Standing,0.0,behavior
+00:00:01.60,1,Zone B - Cashier / Restricted,Walking,0.27,behavior
+00:00:02.27,1,Zone B - Cashier / Restricted,Standing,0.93,behavior
+00:00:02.67,1,Zone B - Cashier / Restricted,Sitting / Crouching,1.33,behavior
+00:00:02.94,1,Zone B - Cashier / Restricted,Walking,1.6,behavior
+00:00:03.27,2,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
+00:00:03.27,2,Zone B - Cashier / Restricted,Standing,0.0,behavior
+00:00:03.54,2,Zone B - Cashier / Restricted,Walking,0.27,behavior
+00:00:03.94,1,Zone B - Cashier / Restricted,Walking,2.6,behavior
+00:00:04.20,1,Zone B - Cashier / Restricted,Standing,2.87,behavior
+00:00:04.40,2,Zone B - Cashier / Restricted,Standing,1.13,behavior
+00:00:04.67,2,Zone B - Cashier / Restricted,Walking,1.4,behavior
+00:00:04.87,1,Zone B - Cashier / Restricted,Walking,3.54,behavior
+00:00:05.21,2,Zone B - Cashier / Restricted,Standing,1.94,behavior
+00:00:05.47,2,Zone B - Cashier / Restricted,Walking,2.2,behavior
+00:00:05.74,1,Zone B - Cashier / Restricted,Reaching / Hand Raised,4.4,behavior
+00:00:06.14,2,Zone B - Cashier / Restricted,Standing,2.87,behavior
+00:00:06.74,1,Zone B - Cashier / Restricted,Reaching / Hand Raised,5.41,behavior
+00:00:07.14,2,Zone B - Cashier / Restricted,Standing,3.87,behavior
+00:00:07.41,2,Zone B - Cashier / Restricted,Walking,4.14,behavior
+00:00:07.47,1,Zone B - Cashier / Restricted,Standing,6.14,behavior
+00:00:07.67,2,Zone B - Cashier / Restricted,Standing,4.4,behavior
+00:00:07.74,1,Zone B - Cashier / Restricted,Reaching / Hand Raised,6.41,behavior
+00:00:08.34,3,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
+00:00:08.34,2,Zone B - Cashier / Restricted,Walking,5.07,behavior
+00:00:08.34,3,Zone B - Cashier / Restricted,Standing,0.0,behavior
+00:00:08.54,1,Zone B - Cashier / Restricted,Walking,7.21,behavior
+00:00:08.61,3,Zone B - Cashier / Restricted,Walking,0.27,behavior
+00:00:08.94,1,Zone B - Cashier / Restricted,Standing,7.61,behavior
+00:00:09.08,3,Zone B - Cashier / Restricted,Standing,0.73,behavior
+00:00:09.28,1,Zone B - Cashier / Restricted,Walking,7.94,behavior
+00:00:09.34,2,Zone B - Cashier / Restricted,Walking,6.07,behavior
+00:00:09.41,3,Zone B - Cashier / Restricted,Walking,1.07,behavior
+00:00:09.74,1,Zone B - Cashier / Restricted,Standing,8.41,behavior
+00:00:09.88,4,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
+00:00:09.88,4,Zone B - Cashier / Restricted,Standing,0.0,behavior
+00:00:10.01,1,Zone B - Cashier / Restricted,Walking,8.68,behavior
+00:00:10.01,3,Zone B - Cashier / Restricted,Sitting / Crouching,1.67,behavior
+00:00:10.14,4,Zone B - Cashier / Restricted,Walking,0.27,behavior
+00:00:10.41,3,Zone B - Cashier / Restricted,Standing,2.07,behavior
+00:00:10.54,1,Zone B - Cashier / Restricted,Standing,9.21,behavior
+00:00:10.81,1,Zone B - Cashier / Restricted,Walking,9.48,behavior
+00:00:10.94,3,Zone B - Cashier / Restricted,Walking,2.6,behavior
+00:00:11.14,4,Zone B - Cashier / Restricted,Walking,1.27,behavior
+00:00:09.74,2,Zone B - Cashier / Restricted,Zone Exit,6.47,zone_transition
+00:00:11.34,1,Zone B - Cashier / Restricted,Standing,10.01,behavior
+00:00:11.61,1,Zone B - Cashier / Restricted,Walking,10.28,behavior
+00:00:11.61,3,Zone B - Cashier / Restricted,Standing,3.27,behavior
+00:00:11.61,4,Zone B - Cashier / Restricted,Standing,1.74,behavior
+00:00:12.28,3,Zone B - Cashier / Restricted,Sitting / Crouching,3.94,behavior
+00:00:12.28,4,Zone B - Cashier / Restricted,Walking,2.4,behavior
+00:00:12.61,1,Zone B - Cashier / Restricted,Walking,11.28,behavior
+00:00:12.68,4,Zone B - Cashier / Restricted,Standing,2.8,behavior
+00:00:12.95,3,Zone B - Cashier / Restricted,Standing,4.6,behavior
+00:00:13.08,4,Zone B - Cashier / Restricted,Walking,3.2,behavior
+00:00:13.15,1,Zone B - Cashier / Restricted,Standing,11.81,behavior
+00:00:13.88,3,Zone B - Cashier / Restricted,Sitting / Crouching,5.54,behavior
+00:00:14.01,1,Zone B - Cashier / Restricted,Walking,12.68,behavior
+00:00:14.08,4,Zone B - Cashier / Restricted,Walking,4.2,behavior
+00:00:14.15,3,Zone B - Cashier / Restricted,Standing,5.81,behavior
+00:00:14.55,4,Zone B - Cashier / Restricted,Standing,4.67,behavior
+00:00:15.02,1,Zone B - Cashier / Restricted,Walking,13.68,behavior
+00:00:15.15,3,Zone B - Cashier / Restricted,Standing,6.81,behavior
+00:00:15.28,1,Zone B - Cashier / Restricted,Standing,13.95,behavior
+00:00:15.35,4,Zone B - Cashier / Restricted,Walking,5.47,behavior
+00:00:15.82,1,Zone B - Cashier / Restricted,Walking,14.48,behavior
+00:00:16.15,3,Zone B - Cashier / Restricted,Standing,7.81,behavior
+00:00:16.35,1,Zone B - Cashier / Restricted,Loitering,15.02,loitering_alert
+00:00:16.35,4,Zone B - Cashier / Restricted,Walking,6.47,behavior
+00:00:17.08,4,Zone B - Cashier / Restricted,Standing,7.21,behavior
+00:00:17.15,3,Zone B - Cashier / Restricted,Standing,8.81,behavior
+00:00:17.35,4,Zone B - Cashier / Restricted,Walking,7.47,behavior
+00:00:17.62,4,Zone B - Cashier / Restricted,Standing,7.74,behavior
+00:00:16.35,1,Zone B - Cashier / Restricted,Zone Exit,15.02,zone_transition
+00:00:17.88,4,Zone B - Cashier / Restricted,Walking,8.01,behavior
+00:00:18.02,5,Zone A - Gaming Table,Zone Enter,0.0,zone_transition
+00:00:18.02,5,Zone A - Gaming Table,Standing,0.0,behavior
+00:00:18.15,3,Zone B - Cashier / Restricted,Standing,9.81,behavior
+00:00:18.15,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,8.27,behavior
+00:00:18.28,7,Zone B - Cashier / Restricted,Zone Enter,0.0,zone_transition
+00:00:18.28,5,Zone A - Gaming Table,Walking,0.27,behavior
+00:00:18.28,7,Zone B - Cashier / Restricted,Standing,0.0,behavior
+00:00:18.55,3,Zone B - Cashier / Restricted,Sitting / Crouching,10.21,behavior
+00:00:18.55,7,Zone B - Cashier / Restricted,Walking,0.27,behavior
+00:00:18.82,3,Zone B - Cashier / Restricted,Standing,10.48,behavior
+00:00:18.82,5,Zone A - Gaming Table,Standing,0.8,behavior
+00:00:18.89,7,Zone B - Cashier / Restricted,Standing,0.6,behavior
+00:00:19.09,3,Zone B - Cashier / Restricted,Sitting / Crouching,10.74,behavior
+00:00:19.15,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,9.28,behavior
+00:00:19.75,3,Zone B - Cashier / Restricted,Standing,11.41,behavior
+00:00:19.82,5,Zone A - Gaming Table,Standing,1.8,behavior
+00:00:19.89,7,Zone B - Cashier / Restricted,Standing,1.6,behavior
 00:00:19.95,8,Zone A - Gaming Table,Zone Enter,0.0,zone_transition
+00:00:19.95,4,Zone B - Cashier / Restricted,Standing,10.08,behavior
 00:00:19.95,8,Zone A - Gaming Table,Standing,0.0,behavior
-00:00:20.09,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,16.15,behavior
-00:00:20.09,7,Zone A - Gaming Table,Walking,2.0,behavior
-00:00:20.22,6,Zone B - Cashier / Restricted,Walking,2.14,behavior
+00:00:20.09,5,Zone A - Gaming Table,Walking,2.07,behavior
+00:00:20.15,7,Zone B - Cashier / Restricted,Walking,1.87,behavior
+00:00:20.22,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,10.34,behavior
 00:00:20.22,8,Zone A - Gaming Table,Walking,0.27,behavior
-00:00:20.49,3,Zone B - Cashier / Restricted,Loitering,16.55,behavior
-00:00:20.55,7,Zone A - Gaming Table,Standing,2.47,behavior
-00:00:20.69,5,Zone B - Cashier / Restricted,Standing,12.28,behavior
+00:00:20.55,5,Zone A - Gaming Table,Standing,2.54,behavior
+00:00:20.62,7,Zone B - Cashier / Restricted,Standing,2.34,behavior
+00:00:20.75,3,Zone B - Cashier / Restricted,Standing,12.41,behavior
+00:00:20.82,4,Zone B - Cashier / Restricted,Standing,10.94,behavior
+00:00:20.89,7,Zone B - Cashier / Restricted,Walking,2.6,behavior
 00:00:20.89,8,Zone A - Gaming Table,Standing,0.93,behavior
-00:00:21.02,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,17.08,behavior
-00:00:21.09,7,Zone A - Gaming Table,Walking,3.0,behavior
-00:00:21.22,6,Zone B - Cashier / Restricted,Walking,3.14,behavior
-00:00:21.49,6,Zone B - Cashier / Restricted,Standing,3.4,behavior
-00:00:21.62,3,Zone B - Cashier / Restricted,Loitering,17.68,behavior
-00:00:21.69,5,Zone B - Cashier / Restricted,Standing,13.28,behavior
-00:00:21.76,6,Zone B - Cashier / Restricted,Reaching / Hand Raised,3.67,behavior
-00:00:21.76,7,Zone A - Gaming Table,Standing,3.67,behavior
+00:00:21.02,5,Zone A - Gaming Table,Walking,3.0,behavior
+00:00:21.09,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,11.21,behavior
+00:00:21.29,7,Zone B - Cashier / Restricted,Standing,3.0,behavior
+00:00:21.62,7,Zone B - Cashier / Restricted,Walking,3.34,behavior
+00:00:21.76,3,Zone B - Cashier / Restricted,Standing,13.41,behavior
 00:00:21.89,8,Zone A - Gaming Table,Standing,1.94,behavior
-00:00:21.96,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,18.02,behavior
-00:00:22.02,6,Zone B - Cashier / Restricted,Walking,3.94,behavior
-00:00:22.29,7,Zone A - Gaming Table,Walking,4.2,behavior
-00:00:22.56,7,Zone A - Gaming Table,Standing,4.47,behavior
-00:00:22.62,5,Zone B - Cashier / Restricted,Walking,14.21,behavior
-00:00:22.62,6,Zone B - Cashier / Restricted,Standing,4.54,behavior
-00:00:22.82,8,Zone A - Gaming Table,Walking,2.87,behavior
-00:00:22.89,7,Zone A - Gaming Table,Walking,4.8,behavior
-00:00:22.96,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,19.02,behavior
-00:00:23.09,5,Zone B - Cashier / Restricted,Standing,14.68,behavior
-00:00:23.16,6,Zone B - Cashier / Restricted,Sitting / Crouching,5.07,behavior
-00:00:23.29,8,Zone A - Gaming Table,Sitting / Crouching,3.34,behavior
-00:00:23.42,5,Zone B - Cashier / Restricted,Loitering,15.02,loitering_alert
-00:00:23.62,7,Zone A - Gaming Table,Standing,5.54,behavior
+00:00:22.02,5,Zone A - Gaming Table,Walking,4.0,behavior
+00:00:22.09,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,12.21,behavior
+00:00:22.29,5,Zone A - Gaming Table,Standing,4.27,behavior
+00:00:22.56,3,Zone B - Cashier / Restricted,Walking,14.21,behavior
+00:00:22.56,5,Zone A - Gaming Table,Walking,4.54,behavior
+00:00:22.62,7,Zone B - Cashier / Restricted,Standing,4.34,behavior
+00:00:22.69,8,Zone A - Gaming Table,Walking,2.74,behavior
+00:00:23.09,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,13.21,behavior
+00:00:23.22,7,Zone B - Cashier / Restricted,Sitting / Crouching,4.94,behavior
+00:00:23.36,3,Zone B - Cashier / Restricted,Loitering,15.01,loitering_alert
+00:00:23.36,8,Zone A - Gaming Table,Sitting / Crouching,3.4,behavior
+00:00:23.56,5,Zone A - Gaming Table,Standing,5.54,behavior
 00:00:23.62,8,Zone A - Gaming Table,Standing,3.67,behavior
-00:00:23.76,3,Zone B - Cashier / Restricted,Loitering,19.82,behavior
-00:00:23.89,8,Zone A - Gaming Table,Walking,3.94,behavior
-00:00:24.16,6,Zone B - Cashier / Restricted,Sitting / Crouching,6.07,behavior
-00:00:24.16,8,Zone A - Gaming Table,Sitting / Crouching,4.2,behavior
-00:00:24.42,5,Zone B - Cashier / Restricted,Loitering,16.02,behavior
-00:00:24.42,6,Zone B - Cashier / Restricted,Standing,6.34,behavior
-00:00:24.42,8,Zone A - Gaming Table,Standing,4.47,behavior
-00:00:24.62,7,Zone A - Gaming Table,Standing,6.54,behavior
-00:00:24.69,6,Zone B - Cashier / Restricted,Walking,6.61,behavior
-00:00:24.69,8,Zone A - Gaming Table,Sitting / Crouching,4.74,behavior
-00:00:24.76,3,Zone B - Cashier / Restricted,Loitering,20.82,behavior
-00:00:25.02,6,Zone B - Cashier / Restricted,Standing,6.94,behavior
-00:00:25.16,8,Zone A - Gaming Table,Reaching / Hand Raised,5.21,behavior
-00:00:25.43,5,Zone B - Cashier / Restricted,Loitering,17.02,behavior
-00:00:25.43,7,Zone A - Gaming Table,Walking,7.34,behavior
+00:00:23.76,4,Zone B - Cashier / Restricted,Walking,13.88,behavior
+00:00:23.96,8,Zone A - Gaming Table,Walking,4.0,behavior
+00:00:24.16,4,Zone B - Cashier / Restricted,Standing,14.28,behavior
+00:00:24.22,7,Zone B - Cashier / Restricted,Sitting / Crouching,5.94,behavior
+00:00:24.22,8,Zone A - Gaming Table,Sitting / Crouching,4.27,behavior
+00:00:24.36,3,Zone B - Cashier / Restricted,Loitering,16.02,behavior
+00:00:24.36,5,Zone A - Gaming Table,Walking,6.34,behavior
+00:00:24.49,7,Zone B - Cashier / Restricted,Standing,6.21,behavior
+00:00:24.49,8,Zone A - Gaming Table,Standing,4.54,behavior
+00:00:24.62,5,Zone A - Gaming Table,Standing,6.61,behavior
+00:00:24.76,4,Zone B - Cashier / Restricted,Walking,14.88,behavior
+00:00:24.76,7,Zone B - Cashier / Restricted,Walking,6.47,behavior
+00:00:24.76,8,Zone A - Gaming Table,Sitting / Crouching,4.8,behavior
+00:00:24.89,4,Zone B - Cashier / Restricted,Loitering,15.02,loitering_alert
+00:00:25.16,7,Zone B - Cashier / Restricted,Standing,6.87,behavior
+00:00:25.23,8,Zone A - Gaming Table,Reaching / Hand Raised,5.27,behavior
+00:00:25.36,3,Zone B - Cashier / Restricted,Loitering,17.02,behavior
+00:00:25.43,5,Zone A - Gaming Table,Walking,7.41,behavior
 00:00:25.49,8,Zone A - Gaming Table,Sitting / Crouching,5.54,behavior
-00:00:25.69,7,Zone A - Gaming Table,Standing,7.61,behavior
-00:00:25.76,3,Zone B - Cashier / Restricted,Loitering,21.82,behavior
 00:00:25.76,8,Zone A - Gaming Table,Reaching / Hand Raised,5.81,behavior
-00:00:25.96,7,Zone A - Gaming Table,Walking,7.87,behavior
-00:00:26.03,6,Zone B - Cashier / Restricted,Standing,7.94,behavior
-00:00:26.23,8,Zone A - Gaming Table,Sitting / Crouching,6.27,behavior
-00:00:26.29,6,Zone B - Cashier / Restricted,Walking,8.21,behavior
-00:00:26.43,5,Zone B - Cashier / Restricted,Loitering,18.02,behavior
-00:00:26.56,6,Zone B - Cashier / Restricted,Standing,8.48,behavior
-00:00:26.76,3,Zone B - Cashier / Restricted,Loitering,22.82,behavior
-00:00:26.83,7,Zone A - Gaming Table,Standing,8.74,behavior
-00:00:27.23,8,Zone A - Gaming Table,Sitting / Crouching,7.27,behavior
-00:00:27.43,5,Zone B - Cashier / Restricted,Loitering,19.02,behavior
-00:00:27.56,6,Zone B - Cashier / Restricted,Standing,9.48,behavior
-00:00:27.76,3,Zone B - Cashier / Restricted,Loitering,23.82,behavior
-00:00:27.83,6,Zone B - Cashier / Restricted,Walking,9.74,behavior
-00:00:27.83,7,Zone A - Gaming Table,Standing,9.74,behavior
-00:00:28.09,6,Zone B - Cashier / Restricted,Standing,10.01,behavior
-00:00:28.23,8,Zone A - Gaming Table,Sitting / Crouching,8.27,behavior
-00:00:28.43,5,Zone B - Cashier / Restricted,Loitering,20.02,behavior
-00:00:28.43,7,Zone A - Gaming Table,Walking,10.34,behavior
-00:00:28.63,6,Zone B - Cashier / Restricted,Walking,10.54,behavior
-00:00:28.76,3,Zone B - Cashier / Restricted,Loitering,24.82,behavior
-00:00:28.90,6,Zone B - Cashier / Restricted,Standing,10.81,behavior
-00:00:29.03,7,Zone A - Gaming Table,Standing,10.94,behavior
-00:00:29.23,8,Zone A - Gaming Table,Sitting / Crouching,9.28,behavior
-00:00:29.30,7,Zone A - Gaming Table,Walking,11.21,behavior
-00:00:29.43,5,Zone B - Cashier / Restricted,Loitering,21.02,behavior
-00:00:29.50,8,Zone A - Gaming Table,Reaching / Hand Raised,9.54,behavior
-00:00:29.76,3,Zone B - Cashier / Restricted,Loitering,25.83,behavior
-00:00:29.90,6,Zone B - Cashier / Restricted,Standing,11.81,behavior
-00:00:29.96,7,Zone A - Gaming Table,Standing,11.88,behavior
-00:00:30.43,5,Zone B - Cashier / Restricted,Loitering,22.02,behavior
-00:00:30.50,8,Zone A - Gaming Table,Reaching / Hand Raised,10.54,behavior
-00:00:30.76,3,Zone B - Cashier / Restricted,Loitering,26.83,behavior
-00:00:30.90,6,Zone B - Cashier / Restricted,Standing,12.81,behavior
-00:00:30.96,7,Zone A - Gaming Table,Standing,12.88,behavior
-00:00:31.43,5,Zone B - Cashier / Restricted,Loitering,23.02,behavior
-00:00:31.50,8,Zone A - Gaming Table,Reaching / Hand Raised,11.54,behavior
-00:00:31.77,3,Zone B - Cashier / Restricted,Loitering,27.83,behavior
-00:00:31.77,8,Zone A - Gaming Table,Walking,11.81,behavior
-00:00:31.90,6,Zone B - Cashier / Restricted,Standing,13.81,behavior
-00:00:31.97,7,Zone A - Gaming Table,Standing,13.88,behavior
-00:00:32.03,8,Zone A - Gaming Table,Sitting / Crouching,12.08,behavior
-00:00:32.23,7,Zone A - Gaming Table,Walking,14.15,behavior
-00:00:32.37,5,Zone B - Cashier / Restricted,Sitting / Crouching,23.96,behavior
+00:00:25.89,4,Zone B - Cashier / Restricted,Loitering,16.02,behavior
+00:00:25.89,5,Zone A - Gaming Table,Standing,7.87,behavior
+00:00:26.16,5,Zone A - Gaming Table,Walking,8.14,behavior
+00:00:26.16,7,Zone B - Cashier / Restricted,Standing,7.87,behavior
+00:00:26.29,8,Zone A - Gaming Table,Sitting / Crouching,6.34,behavior
+00:00:26.36,3,Zone B - Cashier / Restricted,Loitering,18.02,behavior
+00:00:26.56,5,Zone A - Gaming Table,Standing,8.54,behavior
+00:00:26.83,5,Zone A - Gaming Table,Walking,8.81,behavior
+00:00:26.89,4,Zone B - Cashier / Restricted,Loitering,17.02,behavior
+00:00:27.16,7,Zone B - Cashier / Restricted,Standing,8.88,behavior
+00:00:27.29,8,Zone A - Gaming Table,Sitting / Crouching,7.34,behavior
+00:00:27.36,3,Zone B - Cashier / Restricted,Loitering,19.02,behavior
+00:00:27.43,5,Zone A - Gaming Table,Standing,9.41,behavior
+00:00:27.63,7,Zone B - Cashier / Restricted,Walking,9.34,behavior
+00:00:27.89,4,Zone B - Cashier / Restricted,Loitering,18.02,behavior
+00:00:27.89,5,Zone A - Gaming Table,Walking,9.88,behavior
+00:00:28.03,7,Zone B - Cashier / Restricted,Standing,9.74,behavior
+00:00:28.16,5,Zone A - Gaming Table,Standing,10.14,behavior
+00:00:28.29,8,Zone A - Gaming Table,Sitting / Crouching,8.34,behavior
+00:00:28.36,3,Zone B - Cashier / Restricted,Loitering,20.02,behavior
+00:00:28.43,5,Zone A - Gaming Table,Walking,10.41,behavior
+00:00:28.70,5,Zone A - Gaming Table,Standing,10.68,behavior
+00:00:28.90,4,Zone B - Cashier / Restricted,Loitering,19.02,behavior
+00:00:29.03,7,Zone B - Cashier / Restricted,Standing,10.74,behavior
+00:00:29.10,5,Zone A - Gaming Table,Walking,11.08,behavior
+00:00:29.30,8,Zone A - Gaming Table,Sitting / Crouching,9.34,behavior
+00:00:29.36,3,Zone B - Cashier / Restricted,Loitering,21.02,behavior
+00:00:29.56,8,Zone A - Gaming Table,Reaching / Hand Raised,9.61,behavior
+00:00:29.90,4,Zone B - Cashier / Restricted,Loitering,20.02,behavior
+00:00:30.03,7,Zone B - Cashier / Restricted,Standing,11.75,behavior
+00:00:30.10,9,Zone A - Gaming Table,Zone Enter,0.0,zone_transition
+00:00:30.10,9,Zone A - Gaming Table,Standing,0.0,behavior
+00:00:30.36,3,Zone B - Cashier / Restricted,Loitering,22.02,behavior
+00:00:30.56,8,Zone A - Gaming Table,Reaching / Hand Raised,10.61,behavior
+00:00:29.10,5,Zone A - Gaming Table,Zone Exit,11.08,zone_transition
+00:00:30.90,4,Zone B - Cashier / Restricted,Loitering,21.02,behavior
+00:00:30.96,7,Zone B - Cashier / Restricted,Walking,12.68,behavior
+00:00:31.10,9,Zone A - Gaming Table,Standing,1.0,behavior
+00:00:31.23,7,Zone B - Cashier / Restricted,Standing,12.95,behavior
+00:00:31.36,3,Zone B - Cashier / Restricted,Loitering,23.02,behavior
+00:00:31.50,7,Zone B - Cashier / Restricted,Walking,13.21,behavior
+00:00:31.56,8,Zone A - Gaming Table,Reaching / Hand Raised,11.61,behavior
+00:00:31.77,7,Zone B - Cashier / Restricted,Standing,13.48,behavior
+00:00:31.83,8,Zone A - Gaming Table,Walking,11.88,behavior
+00:00:31.90,4,Zone B - Cashier / Restricted,Loitering,22.02,behavior
+00:00:32.10,8,Zone A - Gaming Table,Sitting / Crouching,12.15,behavior
+00:00:32.10,9,Zone A - Gaming Table,Walking,2.0,behavior
+00:00:32.37,3,Zone B - Cashier / Restricted,Loitering,24.02,behavior
 00:00:32.43,8,Zone A - Gaming Table,Walking,12.48,behavior
-00:00:32.50,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,28.56,behavior
-00:00:32.63,5,Zone B - Cashier / Restricted,Reaching / Hand Raised,24.22,behavior
-00:00:32.70,7,Zone A - Gaming Table,Standing,14.61,behavior
-00:00:32.90,5,Zone B - Cashier / Restricted,Sitting / Crouching,24.49,behavior
-00:00:32.90,6,Zone B - Cashier / Restricted,Standing,14.81,behavior
-00:00:32.97,7,Zone A - Gaming Table,Walking,14.88,behavior
+00:00:32.57,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,22.69,behavior
+00:00:32.70,3,Zone B - Cashier / Restricted,Sitting / Crouching,24.36,behavior
+00:00:32.77,7,Zone B - Cashier / Restricted,Standing,14.48,behavior
+00:00:32.77,9,Zone A - Gaming Table,Standing,2.67,behavior
 00:00:32.97,8,Zone A - Gaming Table,Standing,13.01,behavior
-00:00:33.10,6,Zone B - Cashier / Restricted,Loitering,15.02,loitering_alert
-00:00:33.10,7,Zone A - Gaming Table,Loitering,15.02,loitering_alert
-00:00:33.23,5,Zone B - Cashier / Restricted,Reaching / Hand Raised,24.82,behavior
-00:00:33.50,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,29.56,behavior
+00:00:33.17,7,Zone B - Cashier / Restricted,Walking,14.88,behavior
+00:00:33.23,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,24.89,behavior
+00:00:33.30,7,Zone B - Cashier / Restricted,Loitering,15.02,loitering_alert
 00:00:33.50,8,Zone A - Gaming Table,Sitting / Crouching,13.55,behavior
-00:00:33.03,6,Zone B - Cashier / Restricted,Zone Exit,14.95,zone_transition
-00:00:33.57,5,Zone B - Cashier / Restricted,Sitting / Crouching,25.16,behavior
-00:00:33.57,6,Outside Zones,Standing,0.0,behavior
+00:00:33.57,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,23.69,behavior
+00:00:33.63,3,Zone B - Cashier / Restricted,Sitting / Crouching,25.29,behavior
 00:00:33.77,8,Zone A - Gaming Table,Standing,13.81,behavior
-00:00:34.03,5,Zone B - Cashier / Restricted,Loitering,25.63,behavior
-00:00:34.10,7,Zone A - Gaming Table,Loitering,16.02,behavior
-00:00:34.10,8,Zone A - Gaming Table,Walking,14.15,behavior
-00:00:34.30,5,Zone B - Cashier / Restricted,Sitting / Crouching,25.89,behavior
-00:00:34.37,6,Outside Zones,Walking,0.0,behavior
-00:00:34.50,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,30.56,behavior
+00:00:33.77,9,Zone A - Gaming Table,Standing,3.67,behavior
+00:00:33.43,7,Zone B - Cashier / Restricted,Zone Exit,15.15,zone_transition
+00:00:33.97,7,Outside Zones,Standing,0.0,behavior
+00:00:34.03,3,Zone B - Cashier / Restricted,Loitering,25.69,behavior
+00:00:34.03,8,Zone A - Gaming Table,Walking,14.08,behavior
+00:00:34.10,9,Zone A - Gaming Table,Walking,4.0,behavior
+00:00:34.30,3,Zone B - Cashier / Restricted,Sitting / Crouching,25.96,behavior
+00:00:34.57,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,24.69,behavior
 00:00:34.57,8,Zone A - Gaming Table,Sitting / Crouching,14.61,behavior
 00:00:34.97,8,Zone A - Gaming Table,Loitering,15.01,loitering_alert
-00:00:35.04,5,Zone B - Cashier / Restricted,Loitering,26.63,behavior
-00:00:35.10,7,Zone A - Gaming Table,Loitering,17.02,behavior
-00:00:35.50,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,31.56,behavior
-00:00:35.50,5,Zone B - Cashier / Restricted,Reaching / Hand Raised,27.09,behavior
+00:00:35.10,3,Zone B - Cashier / Restricted,Loitering,26.76,behavior
+00:00:35.10,9,Zone A - Gaming Table,Walking,5.01,behavior
+00:00:35.50,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,27.16,behavior
+00:00:35.57,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,25.69,behavior
 00:00:35.57,8,Zone A - Gaming Table,Sitting / Crouching,15.62,behavior
-00:00:35.77,7,Zone A - Gaming Table,Sitting / Crouching,17.68,behavior
+00:00:35.77,9,Zone A - Gaming Table,Sitting / Crouching,5.67,behavior
 00:00:35.90,8,Zone A - Gaming Table,Loitering,15.95,behavior
-00:00:36.04,7,Zone A - Gaming Table,Loitering,17.95,behavior
-00:00:36.10,5,Zone B - Cashier / Restricted,Loitering,27.69,behavior
-00:00:36.37,5,Zone B - Cashier / Restricted,Reaching / Hand Raised,27.96,behavior
-00:00:36.50,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,32.57,behavior
-00:00:36.77,3,Zone B - Cashier / Restricted,Loitering,32.83,behavior
+00:00:36.04,9,Zone A - Gaming Table,Walking,5.94,behavior
+00:00:36.17,3,Zone B - Cashier / Restricted,Loitering,27.83,behavior
+00:00:36.44,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,28.09,behavior
+00:00:36.57,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,26.69,behavior
+00:00:36.84,4,Zone B - Cashier / Restricted,Loitering,26.96,behavior
 00:00:36.90,8,Zone A - Gaming Table,Loitering,16.95,behavior
-00:00:37.04,5,Zone B - Cashier / Restricted,Loitering,28.63,behavior
-00:00:37.04,7,Zone A - Gaming Table,Loitering,18.95,behavior
+00:00:37.04,9,Zone A - Gaming Table,Walking,6.94,behavior
+00:00:37.17,3,Zone B - Cashier / Restricted,Loitering,28.83,behavior
 00:00:37.17,8,Zone A - Gaming Table,Sitting / Crouching,17.22,behavior
-00:00:37.77,3,Zone B - Cashier / Restricted,Loitering,33.83,behavior
-00:00:38.04,5,Zone B - Cashier / Restricted,Loitering,29.63,behavior
-00:00:38.04,7,Zone A - Gaming Table,Loitering,19.95,behavior
+00:00:37.77,9,Zone A - Gaming Table,Standing,7.67,behavior
+00:00:37.84,4,Zone B - Cashier / Restricted,Loitering,27.96,behavior
+00:00:38.17,3,Zone B - Cashier / Restricted,Loitering,29.83,behavior
 00:00:38.17,8,Zone A - Gaming Table,Sitting / Crouching,18.22,behavior
+00:00:38.37,9,Zone A - Gaming Table,Walking,8.27,behavior
 00:00:38.44,8,Zone A - Gaming Table,Loitering,18.49,behavior
-00:00:38.77,3,Zone B - Cashier / Restricted,Loitering,34.83,behavior
-00:00:39.04,5,Zone B - Cashier / Restricted,Loitering,30.63,behavior
-00:00:39.04,7,Zone A - Gaming Table,Loitering,20.95,behavior
+00:00:38.84,4,Zone B - Cashier / Restricted,Loitering,28.96,behavior
+00:00:39.17,3,Zone B - Cashier / Restricted,Loitering,30.83,behavior
+00:00:39.31,9,Zone A - Gaming Table,Standing,9.21,behavior
 00:00:39.44,8,Zone A - Gaming Table,Loitering,19.49,behavior
-00:00:39.77,3,Zone B - Cashier / Restricted,Loitering,35.84,behavior
-00:00:40.04,5,Zone B - Cashier / Restricted,Loitering,31.63,behavior
-00:00:40.04,7,Zone A - Gaming Table,Loitering,21.96,behavior
+00:00:39.84,4,Zone B - Cashier / Restricted,Loitering,29.96,behavior
+00:00:40.17,3,Zone B - Cashier / Restricted,Loitering,31.83,behavior
+00:00:40.24,9,Zone A - Gaming Table,Walking,10.14,behavior
 00:00:40.44,8,Zone A - Gaming Table,Loitering,20.49,behavior
-00:00:40.77,3,Zone B - Cashier / Restricted,Loitering,36.84,behavior
+00:00:40.64,9,Zone A - Gaming Table,Standing,10.54,behavior
+00:00:40.84,4,Zone B - Cashier / Restricted,Loitering,30.96,behavior
 00:00:40.84,8,Zone A - Gaming Table,Sitting / Crouching,20.89,behavior
-00:00:41.04,5,Zone B - Cashier / Restricted,Loitering,32.63,behavior
-00:00:41.04,7,Zone A - Gaming Table,Loitering,22.96,behavior
-00:00:41.17,8,Zone A - Gaming Table,Loitering,21.22,behavior
-00:00:41.78,3,Zone B - Cashier / Restricted,Loitering,37.84,behavior
-00:00:42.04,5,Zone B - Cashier / Restricted,Loitering,33.63,behavior
-00:00:42.04,7,Zone A - Gaming Table,Loitering,23.96,behavior
-00:00:42.18,8,Zone A - Gaming Table,Loitering,22.22,behavior
-00:00:42.78,3,Zone B - Cashier / Restricted,Loitering,38.84,behavior
-00:00:43.04,5,Zone B - Cashier / Restricted,Loitering,34.63,behavior
-00:00:43.04,7,Zone A - Gaming Table,Loitering,24.96,behavior
-00:00:43.18,8,Zone A - Gaming Table,Loitering,23.22,behavior
-00:00:43.78,3,Zone B - Cashier / Restricted,Loitering,39.84,behavior
-00:00:44.04,5,Zone B - Cashier / Restricted,Loitering,35.64,behavior
-00:00:44.04,7,Zone A - Gaming Table,Loitering,25.96,behavior
-00:00:44.18,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,40.24,behavior
-00:00:44.18,8,Zone A - Gaming Table,Loitering,24.22,behavior
-00:00:44.31,9,Zone A - Gaming Table,Zone Enter,0.0,zone_transition
-00:00:44.31,9,Zone A - Gaming Table,Standing,0.0,behavior
-00:00:44.58,9,Zone A - Gaming Table,Walking,0.27,behavior
-00:00:44.98,9,Zone A - Gaming Table,Standing,0.67,behavior
-00:00:45.04,5,Zone B - Cashier / Restricted,Loitering,36.64,behavior
-00:00:45.18,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,41.24,behavior
-00:00:45.18,8,Zone A - Gaming Table,Loitering,25.23,behavior
-00:00:45.45,7,Zone A - Gaming Table,Loitering,27.36,behavior
-00:00:45.85,9,Zone A - Gaming Table,Sitting / Crouching,1.53,behavior
-00:00:46.05,5,Zone B - Cashier / Restricted,Loitering,37.64,behavior
-00:00:46.18,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,42.24,behavior
-00:00:46.18,8,Zone A - Gaming Table,Loitering,26.23,behavior
-00:00:46.45,9,Zone A - Gaming Table,Standing,2.14,behavior
-00:00:46.71,9,Zone A - Gaming Table,Sitting / Crouching,2.4,behavior
-00:00:46.98,9,Zone A - Gaming Table,Walking,2.67,behavior
-00:00:47.05,5,Zone B - Cashier / Restricted,Loitering,38.64,behavior
-00:00:47.18,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,43.24,behavior
-00:00:47.18,8,Zone A - Gaming Table,Loitering,27.23,behavior
-00:00:45.98,7,Zone A - Gaming Table,Zone Exit,27.89,zone_transition
-00:00:47.58,9,Zone A - Gaming Table,Standing,3.27,behavior
-00:00:48.05,5,Zone B - Cashier / Restricted,Loitering,39.64,behavior
-00:00:48.11,9,Zone A - Gaming Table,Walking,3.8,behavior
-00:00:48.18,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,44.24,behavior
-00:00:48.18,8,Zone A - Gaming Table,Loitering,28.23,behavior
-00:00:48.45,9,Zone A - Gaming Table,Standing,4.14,behavior
-00:00:49.05,3,Zone B - Cashier / Restricted,Loitering,45.11,behavior
-00:00:49.05,5,Zone B - Cashier / Restricted,Loitering,40.64,behavior
-00:00:49.12,9,Zone A - Gaming Table,Walking,4.8,behavior
-00:00:49.18,8,Zone A - Gaming Table,Loitering,29.23,behavior
-00:00:49.52,3,Zone B - Cashier / Restricted,Reaching / Hand Raised,45.58,behavior
-00:00:49.78,3,Zone B - Cashier / Restricted,Loitering,45.85,behavior
-00:00:50.05,5,Zone B - Cashier / Restricted,Loitering,41.64,behavior
-00:00:50.12,9,Zone A - Gaming Table,Walking,5.81,behavior
-00:00:50.18,8,Zone A - Gaming Table,Loitering,30.23,behavior
-00:00:50.78,3,Zone B - Cashier / Restricted,Loitering,46.85,behavior
-00:00:50.92,9,Zone A - Gaming Table,Standing,6.61,behavior
-00:00:51.05,5,Zone B - Cashier / Restricted,Loitering,42.64,behavior
-00:00:51.18,8,Zone A - Gaming Table,Loitering,31.23,behavior
-00:00:51.65,10,Zone A - Gaming Table,Zone Enter,0.0,zone_transition
-00:00:51.65,10,Zone A - Gaming Table,Standing,0.0,behavior
-00:00:51.79,3,Zone B - Cashier / Restricted,Loitering,47.85,behavior
-00:00:51.92,9,Zone A - Gaming Table,Standing,7.61,behavior
-00:00:51.99,3,Zone B - Cashier / Restricted,Zone Exit,48.05,zone_transition
-00:00:51.99,5,Zone B - Cashier / Restricted,Zone Exit,43.58,zone_transition
+00:00:41.17,3,Zone B - Cashier / Restricted,Loitering,32.83,behavior
+00:00:41.24,8,Zone A - Gaming Table,Loitering,21.29,behavior
+00:00:41.31,9,Zone A - Gaming Table,Walking,11.21,behavior
+00:00:41.84,4,Zone B - Cashier / Restricted,Loitering,31.97,behavior
+00:00:41.98,9,Zone A - Gaming Table,Standing,11.88,behavior
+00:00:42.18,3,Zone B - Cashier / Restricted,Loitering,33.83,behavior
+00:00:42.24,8,Zone A - Gaming Table,Loitering,22.29,behavior
+00:00:42.84,4,Zone B - Cashier / Restricted,Loitering,32.97,behavior
+00:00:42.98,9,Zone A - Gaming Table,Standing,12.88,behavior
+00:00:43.18,3,Zone B - Cashier / Restricted,Loitering,34.83,behavior
+00:00:43.24,8,Zone A - Gaming Table,Loitering,23.29,behavior
+00:00:43.78,9,Zone A - Gaming Table,Walking,13.68,behavior
+00:00:43.84,4,Zone B - Cashier / Restricted,Loitering,33.97,behavior
+00:00:44.18,3,Zone B - Cashier / Restricted,Loitering,35.84,behavior
+00:00:44.18,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,34.3,behavior
+00:00:44.24,8,Zone A - Gaming Table,Loitering,24.29,behavior
+00:00:44.31,10,Zone A - Gaming Table,Zone Enter,0.0,zone_transition
+00:00:44.31,10,Zone A - Gaming Table,Standing,0.0,behavior
+00:00:44.44,9,Zone A - Gaming Table,Standing,14.35,behavior
+00:00:44.58,10,Zone A - Gaming Table,Walking,0.27,behavior
+00:00:44.98,10,Zone A - Gaming Table,Standing,0.67,behavior
+00:00:45.18,3,Zone B - Cashier / Restricted,Loitering,36.84,behavior
+00:00:45.18,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,35.3,behavior
+00:00:45.25,8,Zone A - Gaming Table,Loitering,25.29,behavior
+00:00:45.91,10,Zone A - Gaming Table,Sitting / Crouching,1.6,behavior
+00:00:44.64,9,Zone A - Gaming Table,Zone Exit,14.55,zone_transition
+00:00:46.18,3,Zone B - Cashier / Restricted,Loitering,37.84,behavior
+00:00:46.18,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,36.3,behavior
+00:00:46.25,8,Zone A - Gaming Table,Loitering,26.29,behavior
+00:00:46.45,10,Zone A - Gaming Table,Standing,2.14,behavior
+00:00:46.71,10,Zone A - Gaming Table,Sitting / Crouching,2.4,behavior
+00:00:46.98,10,Zone A - Gaming Table,Walking,2.67,behavior
+00:00:47.18,3,Zone B - Cashier / Restricted,Loitering,38.84,behavior
+00:00:47.18,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,37.3,behavior
+00:00:47.25,8,Zone A - Gaming Table,Loitering,27.29,behavior
+00:00:47.58,10,Zone A - Gaming Table,Standing,3.27,behavior
+00:00:48.05,10,Zone A - Gaming Table,Walking,3.74,behavior
+00:00:48.18,3,Zone B - Cashier / Restricted,Loitering,39.84,behavior
+00:00:48.18,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,38.3,behavior
+00:00:48.25,8,Zone A - Gaming Table,Loitering,28.29,behavior
+00:00:48.38,10,Zone A - Gaming Table,Standing,4.07,behavior
+00:00:49.12,4,Zone B - Cashier / Restricted,Loitering,39.24,behavior
+00:00:49.18,3,Zone B - Cashier / Restricted,Loitering,40.84,behavior
+00:00:49.25,8,Zone A - Gaming Table,Loitering,29.3,behavior
+00:00:49.25,10,Zone A - Gaming Table,Walking,4.94,behavior
+00:00:49.52,4,Zone B - Cashier / Restricted,Reaching / Hand Raised,39.64,behavior
+00:00:49.78,4,Zone B - Cashier / Restricted,Loitering,39.91,behavior
+00:00:50.18,3,Zone B - Cashier / Restricted,Loitering,41.84,behavior
+00:00:50.25,8,Zone A - Gaming Table,Loitering,30.3,behavior
+00:00:50.25,10,Zone A - Gaming Table,Walking,5.94,behavior
+00:00:50.78,4,Zone B - Cashier / Restricted,Loitering,40.91,behavior
+00:00:50.98,10,Zone A - Gaming Table,Standing,6.67,behavior
+00:00:51.18,3,Zone B - Cashier / Restricted,Loitering,42.84,behavior
+00:00:51.25,8,Zone A - Gaming Table,Loitering,31.3,behavior
+00:00:51.79,4,Zone B - Cashier / Restricted,Loitering,41.91,behavior
+00:00:51.99,10,Zone A - Gaming Table,Standing,7.67,behavior
+00:00:51.99,3,Zone B - Cashier / Restricted,Zone Exit,43.64,zone_transition
+00:00:51.99,4,Zone B - Cashier / Restricted,Zone Exit,42.11,zone_transition
 00:00:51.99,8,Zone A - Gaming Table,Zone Exit,32.03,zone_transition
-00:00:51.99,9,Zone A - Gaming Table,Zone Exit,7.67,zone_transition
-00:00:51.99,10,Zone A - Gaming Table,Zone Exit,0.33,zone_transition
+00:00:51.99,10,Zone A - Gaming Table,Zone Exit,7.67,zone_transition

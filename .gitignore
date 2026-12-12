@@ -24,4 +24,5 @@ models/*.onnx
 
 
 output/phase*.jpg
+output/casino_crowded_annotated.mp4
 !output/phase13_overlay_preview.jpg

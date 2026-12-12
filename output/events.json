@@ -1,23 +1,23 @@
 [
   {
-    "timestamp": "00:00:01.27",
-    "track_id": 2,
+    "timestamp": "00:00:01.33",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Zone Enter",
     "dwell_time_sec": 0.0,
     "event_category": "zone_transition"
   },
   {
-    "timestamp": "00:00:01.27",
-    "track_id": 2,
+    "timestamp": "00:00:01.33",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
     "dwell_time_sec": 0.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:01.53",
-    "track_id": 2,
+    "timestamp": "00:00:01.60",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
     "dwell_time_sec": 0.27,
@@ -25,111 +25,111 @@
   },
   {
     "timestamp": "00:00:02.27",
-    "track_id": 2,
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 1.0,
+    "dwell_time_sec": 0.93,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:02.67",
-    "track_id": 2,
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 1.4,
+    "dwell_time_sec": 1.33,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:02.94",
-    "track_id": 2,
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
-    "dwell_time_sec": 1.67,
+    "dwell_time_sec": 1.6,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:03.94",
-    "track_id": 3,
+    "timestamp": "00:00:03.27",
+    "track_id": 2,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Zone Enter",
     "dwell_time_sec": 0.0,
     "event_category": "zone_transition"
   },
   {
-    "timestamp": "00:00:03.94",
+    "timestamp": "00:00:03.27",
     "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 2.67,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:03.94",
-    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
     "dwell_time_sec": 0.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:04.20",
+    "timestamp": "00:00:03.54",
     "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 2.94,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:04.20",
-    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
     "dwell_time_sec": 0.27,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:04.47",
-    "track_id": 3,
+    "timestamp": "00:00:03.94",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 0.53,
+    "action": "Walking",
+    "dwell_time_sec": 2.6,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:04.74",
-    "track_id": 3,
+    "timestamp": "00:00:04.20",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 2.87,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:04.40",
+    "track_id": 2,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 1.13,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:04.67",
+    "track_id": 2,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
-    "dwell_time_sec": 0.8,
+    "dwell_time_sec": 1.4,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:04.87",
-    "track_id": 2,
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
-    "dwell_time_sec": 3.6,
+    "dwell_time_sec": 3.54,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:05.21",
-    "track_id": 3,
+    "track_id": 2,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 1.27,
+    "dwell_time_sec": 1.94,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:05.47",
-    "track_id": 3,
+    "track_id": 2,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
-    "dwell_time_sec": 1.53,
+    "dwell_time_sec": 2.2,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:05.67",
-    "track_id": 2,
+    "timestamp": "00:00:05.74",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
     "dwell_time_sec": 4.4,
@@ -137,15 +137,15 @@
   },
   {
     "timestamp": "00:00:06.14",
-    "track_id": 3,
+    "track_id": 2,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 2.2,
+    "dwell_time_sec": 2.87,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:06.67",
-    "track_id": 2,
+    "timestamp": "00:00:06.74",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
     "dwell_time_sec": 5.41,
@@ -153,126 +153,334 @@
   },
   {
     "timestamp": "00:00:07.14",
-    "track_id": 3,
+    "track_id": 2,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 3.2,
+    "dwell_time_sec": 3.87,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:07.41",
     "track_id": 2,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 4.14,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:07.47",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
     "dwell_time_sec": 6.14,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:07.41",
-    "track_id": 3,
+    "timestamp": "00:00:07.67",
+    "track_id": 2,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 3.47,
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:07.67",
-    "track_id": 2,
+    "timestamp": "00:00:07.74",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
     "dwell_time_sec": 6.41,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:07.74",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 3.8,
-    "event_category": "behavior"
-  },
-  {
     "timestamp": "00:00:08.34",
     "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 4.4,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:08.41",
-    "track_id": 5,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Zone Enter",
     "dwell_time_sec": 0.0,
     "event_category": "zone_transition"
   },
   {
-    "timestamp": "00:00:08.41",
-    "track_id": 5,
+    "timestamp": "00:00:08.34",
+    "track_id": 2,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 5.07,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:08.34",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
     "dwell_time_sec": 0.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:08.48",
-    "track_id": 2,
+    "timestamp": "00:00:08.54",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
     "dwell_time_sec": 7.21,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:08.68",
-    "track_id": 5,
+    "timestamp": "00:00:08.61",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
     "dwell_time_sec": 0.27,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:09.01",
-    "track_id": 2,
+    "timestamp": "00:00:08.94",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 7.74,
+    "dwell_time_sec": 7.61,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:09.08",
-    "track_id": 5,
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 0.67,
+    "dwell_time_sec": 0.73,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:09.28",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 7.94,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:09.34",
+    "track_id": 2,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 6.07,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:09.41",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 8.14,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:09.48",
-    "track_id": 5,
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
     "dwell_time_sec": 1.07,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:09.68",
-    "track_id": 2,
+    "timestamp": "00:00:09.74",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
     "dwell_time_sec": 8.41,
     "event_category": "behavior"
   },
   {
+    "timestamp": "00:00:09.88",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Zone Enter",
+    "dwell_time_sec": 0.0,
+    "event_category": "zone_transition"
+  },
+  {
+    "timestamp": "00:00:09.88",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:10.01",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 8.68,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:10.01",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 1.67,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:10.14",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 0.27,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:10.41",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 2.07,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:10.54",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 9.21,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:10.81",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 9.48,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:10.94",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 2.6,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:11.14",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 1.27,
+    "event_category": "behavior"
+  },
+  {
     "timestamp": "00:00:09.74",
+    "track_id": 2,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Zone Exit",
+    "dwell_time_sec": 6.47,
+    "event_category": "zone_transition"
+  },
+  {
+    "timestamp": "00:00:11.34",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 10.01,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:11.61",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 10.28,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:11.61",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 3.27,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:11.61",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 1.74,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:12.28",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 3.94,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:12.28",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 2.4,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:12.61",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 11.28,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:12.68",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 2.8,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:12.95",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 4.6,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:13.08",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 3.2,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:13.15",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 11.81,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:13.88",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 5.54,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:14.01",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 12.68,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:14.08",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 4.2,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:14.15",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
@@ -280,47 +488,23 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:10.01",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 8.74,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:10.01",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 1.6,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:10.08",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 6.14,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:10.41",
-    "track_id": 5,
+    "timestamp": "00:00:14.55",
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 2.0,
+    "dwell_time_sec": 4.67,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:10.54",
-    "track_id": 2,
+    "timestamp": "00:00:15.02",
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 9.28,
+    "action": "Walking",
+    "dwell_time_sec": 13.68,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:10.74",
+    "timestamp": "00:00:15.15",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
@@ -328,403 +512,235 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:10.81",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 9.54,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:10.94",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 2.54,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:11.01",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 7.07,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:11.34",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 10.08,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:11.54",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 7.61,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:11.61",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 10.34,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:11.61",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 3.2,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:12.21",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 3.8,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:12.35",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 8.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:12.61",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 11.34,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:12.88",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 8.94,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:12.95",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 4.54,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:13.01",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 11.75,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:13.28",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 9.34,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:13.55",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 9.61,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:13.55",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 5.14,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:13.81",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 9.88,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:13.81",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 5.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:14.01",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 12.75,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:14.55",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 10.61,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:14.81",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 6.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:15.02",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 13.75,
-    "event_category": "behavior"
-  },
-  {
     "timestamp": "00:00:15.28",
-    "track_id": 2,
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 14.01,
+    "dwell_time_sec": 13.95,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:15.35",
-    "track_id": 3,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
-    "dwell_time_sec": 11.41,
+    "dwell_time_sec": 5.47,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:15.82",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 7.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:15.88",
-    "track_id": 2,
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
-    "dwell_time_sec": 14.61,
+    "dwell_time_sec": 14.48,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:16.28",
-    "track_id": 2,
+    "timestamp": "00:00:16.15",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 15.01,
-    "event_category": "loitering_alert"
+    "action": "Standing",
+    "dwell_time_sec": 7.81,
+    "event_category": "behavior"
   },
   {
     "timestamp": "00:00:16.35",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 12.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:16.82",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 8.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:17.02",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 13.08,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:17.35",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 13.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:17.82",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 9.41,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:16.48",
-    "track_id": 2,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Zone Exit",
-    "dwell_time_sec": 15.22,
-    "event_category": "zone_transition"
-  },
-  {
-    "timestamp": "00:00:18.08",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Zone Enter",
-    "dwell_time_sec": 0.0,
-    "event_category": "zone_transition"
-  },
-  {
-    "timestamp": "00:00:18.08",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Zone Enter",
-    "dwell_time_sec": 0.0,
-    "event_category": "zone_transition"
-  },
-  {
-    "timestamp": "00:00:18.08",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 14.15,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.08",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 0.0,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.08",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 0.0,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.35",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 0.27,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.35",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 0.27,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.49",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 10.08,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.75",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 10.34,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.82",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 0.73,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.89",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 0.8,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:18.95",
-    "track_id": 3,
+    "track_id": 1,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 15.02,
     "event_category": "loitering_alert"
   },
   {
-    "timestamp": "00:00:19.02",
+    "timestamp": "00:00:16.35",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 6.47,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:17.08",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 7.21,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:17.15",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 8.81,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:17.35",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 7.47,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:17.62",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 7.74,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:16.35",
+    "track_id": 1,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Zone Exit",
+    "dwell_time_sec": 15.02,
+    "event_category": "zone_transition"
+  },
+  {
+    "timestamp": "00:00:17.88",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 8.01,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.02",
     "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Zone Enter",
+    "dwell_time_sec": 0.0,
+    "event_category": "zone_transition"
+  },
+  {
+    "timestamp": "00:00:18.02",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.15",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 9.81,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.15",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 8.27,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.28",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Zone Enter",
+    "dwell_time_sec": 0.0,
+    "event_category": "zone_transition"
+  },
+  {
+    "timestamp": "00:00:18.28",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 0.27,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.28",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.55",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 10.61,
+    "dwell_time_sec": 10.21,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.55",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 0.27,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.82",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 10.48,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.82",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 0.8,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:18.89",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 0.6,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:19.09",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 15.15,
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 10.74,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:19.69",
-    "track_id": 5,
+    "timestamp": "00:00:19.15",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 9.28,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:19.75",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 11.28,
+    "dwell_time_sec": 11.41,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:19.82",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 1.74,
+    "dwell_time_sec": 1.8,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:19.89",
-    "track_id": 6,
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 1.8,
+    "dwell_time_sec": 1.6,
     "event_category": "behavior"
   },
   {
@@ -737,6 +753,14 @@
   },
   {
     "timestamp": "00:00:19.95",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 10.08,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:19.95",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
@@ -745,26 +769,26 @@
   },
   {
     "timestamp": "00:00:20.09",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 16.15,
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 2.07,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:20.09",
+    "timestamp": "00:00:20.15",
     "track_id": 7,
-    "zone": "Zone A - Gaming Table",
+    "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
-    "dwell_time_sec": 2.0,
+    "dwell_time_sec": 1.87,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:20.22",
-    "track_id": 6,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 2.14,
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 10.34,
     "event_category": "behavior"
   },
   {
@@ -776,27 +800,43 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:20.49",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 16.55,
-    "event_category": "behavior"
-  },
-  {
     "timestamp": "00:00:20.55",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 2.47,
+    "dwell_time_sec": 2.54,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:20.69",
-    "track_id": 5,
+    "timestamp": "00:00:20.62",
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 12.28,
+    "dwell_time_sec": 2.34,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:20.75",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 12.41,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:20.82",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 10.94,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:20.89",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 2.6,
     "event_category": "behavior"
   },
   {
@@ -809,66 +849,42 @@
   },
   {
     "timestamp": "00:00:21.02",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 17.08,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:21.09",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
     "dwell_time_sec": 3.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:21.22",
-    "track_id": 6,
+    "timestamp": "00:00:21.09",
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 3.14,
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 11.21,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:21.49",
-    "track_id": 6,
+    "timestamp": "00:00:21.29",
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 3.4,
+    "dwell_time_sec": 3.0,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:21.62",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 3.34,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:21.76",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 17.68,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:21.69",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 13.28,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:21.76",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 3.67,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:21.76",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 3.67,
+    "dwell_time_sec": 13.41,
     "event_category": "behavior"
   },
   {
@@ -880,112 +896,96 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:21.96",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 18.02,
+    "timestamp": "00:00:22.02",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 4.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:22.02",
-    "track_id": 6,
+    "timestamp": "00:00:22.09",
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 3.94,
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 12.21,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:22.29",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 4.2,
+    "action": "Standing",
+    "dwell_time_sec": 4.27,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:22.56",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 4.47,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:22.62",
-    "track_id": 5,
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Walking",
     "dwell_time_sec": 14.21,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:22.62",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
+    "timestamp": "00:00:22.56",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
     "dwell_time_sec": 4.54,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:22.82",
+    "timestamp": "00:00:22.62",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 4.34,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:22.69",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
-    "dwell_time_sec": 2.87,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:22.89",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 4.8,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:22.96",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 19.02,
+    "dwell_time_sec": 2.74,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:23.09",
-    "track_id": 5,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 14.68,
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 13.21,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:23.16",
-    "track_id": 6,
+    "timestamp": "00:00:23.22",
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 5.07,
+    "dwell_time_sec": 4.94,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:23.29",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 3.34,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:23.42",
-    "track_id": 5,
+    "timestamp": "00:00:23.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 15.02,
+    "dwell_time_sec": 15.01,
     "event_category": "loitering_alert"
   },
   {
-    "timestamp": "00:00:23.62",
-    "track_id": 7,
+    "timestamp": "00:00:23.36",
+    "track_id": 8,
+    "zone": "Zone A - Gaming Table",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 3.4,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:23.56",
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
     "dwell_time_sec": 5.54,
@@ -1001,111 +1001,135 @@
   },
   {
     "timestamp": "00:00:23.76",
-    "track_id": 3,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 19.82,
+    "action": "Walking",
+    "dwell_time_sec": 13.88,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:23.89",
+    "timestamp": "00:00:23.96",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
-    "dwell_time_sec": 3.94,
+    "dwell_time_sec": 4.0,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:24.16",
-    "track_id": 6,
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 14.28,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:24.22",
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 6.07,
+    "dwell_time_sec": 5.94,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:24.16",
+    "timestamp": "00:00:24.22",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 4.2,
+    "dwell_time_sec": 4.27,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:24.42",
-    "track_id": 5,
+    "timestamp": "00:00:24.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 16.02,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:24.42",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
+    "timestamp": "00:00:24.36",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
     "dwell_time_sec": 6.34,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:24.42",
+    "timestamp": "00:00:24.49",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 6.21,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:24.49",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 4.47,
+    "dwell_time_sec": 4.54,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:24.62",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 6.54,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:24.69",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
     "dwell_time_sec": 6.61,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:24.69",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 4.74,
+    "timestamp": "00:00:24.76",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 14.88,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:24.76",
-    "track_id": 3,
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 20.82,
+    "action": "Walking",
+    "dwell_time_sec": 6.47,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:25.02",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 6.94,
+    "timestamp": "00:00:24.76",
+    "track_id": 8,
+    "zone": "Zone A - Gaming Table",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 4.8,
     "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:24.89",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 15.02,
+    "event_category": "loitering_alert"
   },
   {
     "timestamp": "00:00:25.16",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 5.21,
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 6.87,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:25.43",
-    "track_id": 5,
+    "timestamp": "00:00:25.23",
+    "track_id": 8,
+    "zone": "Zone A - Gaming Table",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 5.27,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:25.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 17.02,
@@ -1113,10 +1137,10 @@
   },
   {
     "timestamp": "00:00:25.43",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
-    "dwell_time_sec": 7.34,
+    "dwell_time_sec": 7.41,
     "event_category": "behavior"
   },
   {
@@ -1128,22 +1152,6 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:25.69",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 7.61,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:25.76",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 21.82,
-    "event_category": "behavior"
-  },
-  {
     "timestamp": "00:00:25.76",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
@@ -1152,40 +1160,48 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:25.96",
-    "track_id": 7,
+    "timestamp": "00:00:25.89",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 16.02,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:25.89",
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
-    "action": "Walking",
+    "action": "Standing",
     "dwell_time_sec": 7.87,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:26.03",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 7.94,
+    "timestamp": "00:00:26.16",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 8.14,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:26.23",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 6.27,
+    "timestamp": "00:00:26.16",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 7.87,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:26.29",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 8.21,
+    "track_id": 8,
+    "zone": "Zone A - Gaming Table",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 6.34,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:26.43",
-    "track_id": 5,
+    "timestamp": "00:00:26.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 18.02,
@@ -1193,95 +1209,111 @@
   },
   {
     "timestamp": "00:00:26.56",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 8.48,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:26.76",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 22.82,
+    "dwell_time_sec": 8.54,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:26.83",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 8.74,
+    "action": "Walking",
+    "dwell_time_sec": 8.81,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:27.23",
+    "timestamp": "00:00:26.89",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 17.02,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:27.16",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 8.88,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:27.29",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 7.27,
+    "dwell_time_sec": 7.34,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:27.43",
-    "track_id": 5,
+    "timestamp": "00:00:27.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 19.02,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:27.56",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 9.48,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:27.76",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 23.82,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:27.83",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 9.74,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:27.83",
-    "track_id": 7,
+    "timestamp": "00:00:27.43",
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
+    "dwell_time_sec": 9.41,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:27.63",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 9.34,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:27.89",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 18.02,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:27.89",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 9.88,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:28.03",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
     "dwell_time_sec": 9.74,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:28.09",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
+    "timestamp": "00:00:28.16",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 10.01,
+    "dwell_time_sec": 10.14,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:28.23",
+    "timestamp": "00:00:28.29",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 8.27,
+    "dwell_time_sec": 8.34,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:28.43",
-    "track_id": 5,
+    "timestamp": "00:00:28.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 20.02,
@@ -1289,143 +1321,159 @@
   },
   {
     "timestamp": "00:00:28.43",
-    "track_id": 7,
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
-    "dwell_time_sec": 10.34,
+    "dwell_time_sec": 10.41,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:28.63",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Walking",
-    "dwell_time_sec": 10.54,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:28.76",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 24.82,
+    "timestamp": "00:00:28.70",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 10.68,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:28.90",
-    "track_id": 6,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 10.81,
+    "action": "Loitering",
+    "dwell_time_sec": 19.02,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:29.03",
     "track_id": 7,
-    "zone": "Zone A - Gaming Table",
+    "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 10.94,
+    "dwell_time_sec": 10.74,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:29.23",
-    "track_id": 8,
+    "timestamp": "00:00:29.10",
+    "track_id": 5,
     "zone": "Zone A - Gaming Table",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 9.28,
+    "action": "Walking",
+    "dwell_time_sec": 11.08,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:29.30",
-    "track_id": 7,
+    "track_id": 8,
     "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 11.21,
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 9.34,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:29.43",
-    "track_id": 5,
+    "timestamp": "00:00:29.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 21.02,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:29.50",
+    "timestamp": "00:00:29.56",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 9.54,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:29.76",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 25.83,
+    "dwell_time_sec": 9.61,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:29.90",
-    "track_id": 6,
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 20.02,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:30.03",
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 11.81,
+    "dwell_time_sec": 11.75,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:29.96",
-    "track_id": 7,
+    "timestamp": "00:00:30.10",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Zone Enter",
+    "dwell_time_sec": 0.0,
+    "event_category": "zone_transition"
+  },
+  {
+    "timestamp": "00:00:30.10",
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 11.88,
+    "dwell_time_sec": 0.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:30.43",
-    "track_id": 5,
+    "timestamp": "00:00:30.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 22.02,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:30.50",
+    "timestamp": "00:00:30.56",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 10.54,
+    "dwell_time_sec": 10.61,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:30.76",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 26.83,
-    "event_category": "behavior"
+    "timestamp": "00:00:29.10",
+    "track_id": 5,
+    "zone": "Zone A - Gaming Table",
+    "action": "Zone Exit",
+    "dwell_time_sec": 11.08,
+    "event_category": "zone_transition"
   },
   {
     "timestamp": "00:00:30.90",
-    "track_id": 6,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 12.81,
+    "action": "Loitering",
+    "dwell_time_sec": 21.02,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:30.96",
     "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 12.88,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 12.68,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:31.43",
-    "track_id": 5,
+    "timestamp": "00:00:31.10",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 1.0,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:31.23",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Standing",
+    "dwell_time_sec": 12.95,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:31.36",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
     "dwell_time_sec": 23.02,
@@ -1433,66 +1481,66 @@
   },
   {
     "timestamp": "00:00:31.50",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 13.21,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:31.56",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 11.54,
+    "dwell_time_sec": 11.61,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:31.77",
-    "track_id": 3,
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 27.83,
+    "action": "Standing",
+    "dwell_time_sec": 13.48,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:31.77",
+    "timestamp": "00:00:31.83",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
-    "dwell_time_sec": 11.81,
+    "dwell_time_sec": 11.88,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:31.90",
-    "track_id": 6,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Standing",
-    "dwell_time_sec": 13.81,
+    "action": "Loitering",
+    "dwell_time_sec": 22.02,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:31.97",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 13.88,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:32.03",
+    "timestamp": "00:00:32.10",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 12.08,
+    "dwell_time_sec": 12.15,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:32.23",
-    "track_id": 7,
+    "timestamp": "00:00:32.10",
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
-    "dwell_time_sec": 14.15,
+    "dwell_time_sec": 2.0,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:32.37",
-    "track_id": 5,
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 23.96,
+    "action": "Loitering",
+    "dwell_time_sec": 24.02,
     "event_category": "behavior"
   },
   {
@@ -1504,51 +1552,35 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:32.50",
-    "track_id": 3,
+    "timestamp": "00:00:32.57",
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 28.56,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:32.63",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 24.22,
+    "dwell_time_sec": 22.69,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:32.70",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 14.61,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:32.90",
-    "track_id": 5,
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 24.49,
+    "dwell_time_sec": 24.36,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:32.90",
-    "track_id": 6,
+    "timestamp": "00:00:32.77",
+    "track_id": 7,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Standing",
-    "dwell_time_sec": 14.81,
+    "dwell_time_sec": 14.48,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:32.97",
-    "track_id": 7,
+    "timestamp": "00:00:32.77",
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 14.88,
+    "action": "Standing",
+    "dwell_time_sec": 2.67,
     "event_category": "behavior"
   },
   {
@@ -1560,36 +1592,28 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:33.10",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 15.02,
-    "event_category": "loitering_alert"
-  },
-  {
-    "timestamp": "00:00:33.10",
+    "timestamp": "00:00:33.17",
     "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 15.02,
-    "event_category": "loitering_alert"
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 14.88,
+    "event_category": "behavior"
   },
   {
     "timestamp": "00:00:33.23",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 24.82,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:33.50",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 29.56,
+    "dwell_time_sec": 24.89,
     "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:33.30",
+    "track_id": 7,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 15.02,
+    "event_category": "loitering_alert"
   },
   {
     "timestamp": "00:00:33.50",
@@ -1600,27 +1624,19 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:33.03",
-    "track_id": 6,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Zone Exit",
-    "dwell_time_sec": 14.95,
-    "event_category": "zone_transition"
-  },
-  {
     "timestamp": "00:00:33.57",
-    "track_id": 5,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 25.16,
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 23.69,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:33.57",
-    "track_id": 6,
-    "zone": "Outside Zones",
-    "action": "Standing",
-    "dwell_time_sec": 0.0,
+    "timestamp": "00:00:33.63",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 25.29,
     "event_category": "behavior"
   },
   {
@@ -1632,51 +1648,67 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:34.03",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 25.63,
+    "timestamp": "00:00:33.77",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 3.67,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:34.10",
+    "timestamp": "00:00:33.43",
     "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 16.02,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:34.10",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 14.15,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:34.30",
-    "track_id": 5,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Sitting / Crouching",
-    "dwell_time_sec": 25.89,
-    "event_category": "behavior"
+    "action": "Zone Exit",
+    "dwell_time_sec": 15.15,
+    "event_category": "zone_transition"
   },
   {
-    "timestamp": "00:00:34.37",
-    "track_id": 6,
+    "timestamp": "00:00:33.97",
+    "track_id": 7,
     "zone": "Outside Zones",
-    "action": "Walking",
+    "action": "Standing",
     "dwell_time_sec": 0.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:34.50",
+    "timestamp": "00:00:34.03",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 25.69,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:34.03",
+    "track_id": 8,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 14.08,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:34.10",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 4.0,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:34.30",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Sitting / Crouching",
+    "dwell_time_sec": 25.96,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:34.57",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 30.56,
+    "dwell_time_sec": 24.69,
     "event_category": "behavior"
   },
   {
@@ -1696,19 +1728,19 @@
     "event_category": "loitering_alert"
   },
   {
-    "timestamp": "00:00:35.04",
-    "track_id": 5,
+    "timestamp": "00:00:35.10",
+    "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 26.63,
+    "dwell_time_sec": 26.76,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:35.10",
-    "track_id": 7,
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 17.02,
+    "action": "Walking",
+    "dwell_time_sec": 5.01,
     "event_category": "behavior"
   },
   {
@@ -1716,15 +1748,15 @@
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 31.56,
+    "dwell_time_sec": 27.16,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:35.50",
-    "track_id": 5,
+    "timestamp": "00:00:35.57",
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 27.09,
+    "dwell_time_sec": 25.69,
     "event_category": "behavior"
   },
   {
@@ -1737,10 +1769,10 @@
   },
   {
     "timestamp": "00:00:35.77",
-    "track_id": 7,
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 17.68,
+    "dwell_time_sec": 5.67,
     "event_category": "behavior"
   },
   {
@@ -1753,42 +1785,42 @@
   },
   {
     "timestamp": "00:00:36.04",
-    "track_id": 7,
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 17.95,
+    "action": "Walking",
+    "dwell_time_sec": 5.94,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:36.10",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 27.69,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:36.37",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 27.96,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:36.50",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 32.57,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:36.77",
+    "timestamp": "00:00:36.17",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 32.83,
+    "dwell_time_sec": 27.83,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:36.44",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 28.09,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:36.57",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 26.69,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:36.84",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 26.96,
     "event_category": "behavior"
   },
   {
@@ -1801,18 +1833,18 @@
   },
   {
     "timestamp": "00:00:37.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 28.63,
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 6.94,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:37.04",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
+    "timestamp": "00:00:37.17",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 18.95,
+    "dwell_time_sec": 28.83,
     "event_category": "behavior"
   },
   {
@@ -1825,26 +1857,26 @@
   },
   {
     "timestamp": "00:00:37.77",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 7.67,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:37.84",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 27.96,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:38.17",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 33.83,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:38.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 29.63,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:38.04",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 19.95,
+    "dwell_time_sec": 29.83,
     "event_category": "behavior"
   },
   {
@@ -1856,6 +1888,14 @@
     "event_category": "behavior"
   },
   {
+    "timestamp": "00:00:38.37",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 8.27,
+    "event_category": "behavior"
+  },
+  {
     "timestamp": "00:00:38.44",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
@@ -1864,27 +1904,27 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:38.77",
+    "timestamp": "00:00:38.84",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 28.96,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:39.17",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 34.83,
+    "dwell_time_sec": 30.83,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:39.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 30.63,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:39.04",
-    "track_id": 7,
+    "timestamp": "00:00:39.31",
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 20.95,
+    "action": "Standing",
+    "dwell_time_sec": 9.21,
     "event_category": "behavior"
   },
   {
@@ -1896,27 +1936,27 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:39.77",
+    "timestamp": "00:00:39.84",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 29.96,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:40.17",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 35.84,
+    "dwell_time_sec": 31.83,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:40.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 31.63,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:40.04",
-    "track_id": 7,
+    "timestamp": "00:00:40.24",
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 21.96,
+    "action": "Walking",
+    "dwell_time_sec": 10.14,
     "event_category": "behavior"
   },
   {
@@ -1928,11 +1968,19 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:40.77",
-    "track_id": 3,
+    "timestamp": "00:00:40.64",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 10.54,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:40.84",
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 36.84,
+    "dwell_time_sec": 30.96,
     "event_category": "behavior"
   },
   {
@@ -1944,136 +1992,136 @@
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:41.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 32.63,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:41.04",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 22.96,
-    "event_category": "behavior"
-  },
-  {
     "timestamp": "00:00:41.17",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 21.22,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:41.78",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 37.84,
+    "dwell_time_sec": 32.83,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:42.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 33.63,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:42.04",
-    "track_id": 7,
+    "timestamp": "00:00:41.24",
+    "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 23.96,
+    "dwell_time_sec": 21.29,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:41.31",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 11.21,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:41.84",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 31.97,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:41.98",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 11.88,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:42.18",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 22.22,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:42.78",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 38.84,
+    "dwell_time_sec": 33.83,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:43.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 34.63,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:43.04",
-    "track_id": 7,
+    "timestamp": "00:00:42.24",
+    "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 24.96,
+    "dwell_time_sec": 22.29,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:42.84",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 32.97,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:42.98",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 12.88,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:43.18",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 34.83,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:43.24",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 23.22,
+    "dwell_time_sec": 23.29,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:43.78",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 39.84,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:44.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 35.64,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:44.04",
-    "track_id": 7,
+    "track_id": 9,
     "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 13.68,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:43.84",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 25.96,
+    "dwell_time_sec": 33.97,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:44.18",
     "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 35.84,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:44.18",
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 40.24,
+    "dwell_time_sec": 34.3,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:44.18",
+    "timestamp": "00:00:44.24",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 24.22,
+    "dwell_time_sec": 24.29,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:44.31",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Zone Enter",
     "dwell_time_sec": 0.0,
@@ -2081,15 +2129,23 @@
   },
   {
     "timestamp": "00:00:44.31",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
     "dwell_time_sec": 0.0,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:44.58",
+    "timestamp": "00:00:44.44",
     "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 14.35,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:44.58",
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
     "dwell_time_sec": 0.27,
@@ -2097,79 +2153,79 @@
   },
   {
     "timestamp": "00:00:44.98",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
     "dwell_time_sec": 0.67,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:45.04",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 36.64,
-    "event_category": "behavior"
-  },
-  {
     "timestamp": "00:00:45.18",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 41.24,
+    "action": "Loitering",
+    "dwell_time_sec": 36.84,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:45.18",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 35.3,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:45.25",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 25.23,
+    "dwell_time_sec": 25.29,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:45.45",
-    "track_id": 7,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 27.36,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:45.85",
-    "track_id": 9,
+    "timestamp": "00:00:45.91",
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Sitting / Crouching",
-    "dwell_time_sec": 1.53,
+    "dwell_time_sec": 1.6,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:46.05",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 37.64,
-    "event_category": "behavior"
+    "timestamp": "00:00:44.64",
+    "track_id": 9,
+    "zone": "Zone A - Gaming Table",
+    "action": "Zone Exit",
+    "dwell_time_sec": 14.55,
+    "event_category": "zone_transition"
   },
   {
     "timestamp": "00:00:46.18",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 42.24,
+    "action": "Loitering",
+    "dwell_time_sec": 37.84,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:46.18",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 36.3,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:46.25",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 26.23,
+    "dwell_time_sec": 26.29,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:46.45",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
     "dwell_time_sec": 2.14,
@@ -2177,7 +2233,7 @@
   },
   {
     "timestamp": "00:00:46.71",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Sitting / Crouching",
     "dwell_time_sec": 2.4,
@@ -2185,47 +2241,39 @@
   },
   {
     "timestamp": "00:00:46.98",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
     "dwell_time_sec": 2.67,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:47.05",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 38.64,
-    "event_category": "behavior"
-  },
-  {
     "timestamp": "00:00:47.18",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 43.24,
+    "action": "Loitering",
+    "dwell_time_sec": 38.84,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:47.18",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
-    "action": "Loitering",
-    "dwell_time_sec": 27.23,
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 37.3,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:45.98",
-    "track_id": 7,
+    "timestamp": "00:00:47.25",
+    "track_id": 8,
     "zone": "Zone A - Gaming Table",
-    "action": "Zone Exit",
-    "dwell_time_sec": 27.89,
-    "event_category": "zone_transition"
+    "action": "Loitering",
+    "dwell_time_sec": 27.29,
+    "event_category": "behavior"
   },
   {
     "timestamp": "00:00:47.58",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
     "dwell_time_sec": 3.27,
@@ -2233,178 +2281,162 @@
   },
   {
     "timestamp": "00:00:48.05",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 39.64,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:48.11",
-    "track_id": 9,
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Walking",
-    "dwell_time_sec": 3.8,
+    "dwell_time_sec": 3.74,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:48.18",
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
-    "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 44.24,
+    "action": "Loitering",
+    "dwell_time_sec": 39.84,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:48.18",
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Reaching / Hand Raised",
+    "dwell_time_sec": 38.3,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:48.25",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 28.23,
+    "dwell_time_sec": 28.29,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:48.45",
-    "track_id": 9,
+    "timestamp": "00:00:48.38",
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 4.14,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:49.05",
-    "track_id": 3,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 45.11,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:49.05",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 40.64,
+    "dwell_time_sec": 4.07,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:49.12",
-    "track_id": 9,
-    "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 4.8,
+    "track_id": 4,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 39.24,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:49.18",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 40.84,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:49.25",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 29.23,
+    "dwell_time_sec": 29.3,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:49.25",
+    "track_id": 10,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 4.94,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:49.52",
-    "track_id": 3,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Reaching / Hand Raised",
-    "dwell_time_sec": 45.58,
+    "dwell_time_sec": 39.64,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:49.78",
-    "track_id": 3,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 45.85,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:50.05",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 41.64,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:50.12",
-    "track_id": 9,
-    "zone": "Zone A - Gaming Table",
-    "action": "Walking",
-    "dwell_time_sec": 5.81,
+    "dwell_time_sec": 39.91,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:50.18",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Loitering",
+    "dwell_time_sec": 41.84,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:50.25",
     "track_id": 8,
     "zone": "Zone A - Gaming Table",
     "action": "Loitering",
-    "dwell_time_sec": 30.23,
+    "dwell_time_sec": 30.3,
+    "event_category": "behavior"
+  },
+  {
+    "timestamp": "00:00:50.25",
+    "track_id": 10,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 5.94,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:50.78",
-    "track_id": 3,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 46.85,
+    "dwell_time_sec": 40.91,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:50.92",
-    "track_id": 9,
+    "timestamp": "00:00:50.98",
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 6.61,
-    "event_category": "behavior"
-  },
-  {
-    "timestamp": "00:00:51.05",
-    "track_id": 5,
-    "zone": "Zone B - Cashier / Restricted",
-    "action": "Loitering",
-    "dwell_time_sec": 42.64,
+    "dwell_time_sec": 6.67,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:51.18",
-    "track_id": 8,
-    "zone": "Zone A - Gaming Table",
+    "track_id": 3,
+    "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 31.23,
+    "dwell_time_sec": 42.84,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:51.65",
-    "track_id": 10,
+    "timestamp": "00:00:51.25",
+    "track_id": 8,
     "zone": "Zone A - Gaming Table",
-    "action": "Zone Enter",
-    "dwell_time_sec": 0.0,
-    "event_category": "zone_transition"
-  },
-  {
-    "timestamp": "00:00:51.65",
-    "track_id": 10,
-    "zone": "Zone A - Gaming Table",
-    "action": "Standing",
-    "dwell_time_sec": 0.0,
+    "action": "Loitering",
+    "dwell_time_sec": 31.3,
     "event_category": "behavior"
   },
   {
     "timestamp": "00:00:51.79",
-    "track_id": 3,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Loitering",
-    "dwell_time_sec": 47.85,
+    "dwell_time_sec": 41.91,
     "event_category": "behavior"
   },
   {
-    "timestamp": "00:00:51.92",
-    "track_id": 9,
+    "timestamp": "00:00:51.99",
+    "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Standing",
-    "dwell_time_sec": 7.61,
+    "dwell_time_sec": 7.67,
     "event_category": "behavior"
   },
   {
@@ -2412,15 +2444,15 @@
     "track_id": 3,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Zone Exit",
-    "dwell_time_sec": 48.05,
+    "dwell_time_sec": 43.64,
     "event_category": "zone_transition"
   },
   {
     "timestamp": "00:00:51.99",
-    "track_id": 5,
+    "track_id": 4,
     "zone": "Zone B - Cashier / Restricted",
     "action": "Zone Exit",
-    "dwell_time_sec": 43.58,
+    "dwell_time_sec": 42.11,
     "event_category": "zone_transition"
   },
   {
@@ -2433,18 +2465,10 @@
   },
   {
     "timestamp": "00:00:51.99",
-    "track_id": 9,
-    "zone": "Zone A - Gaming Table",
-    "action": "Zone Exit",
-    "dwell_time_sec": 7.67,
-    "event_category": "zone_transition"
-  },
-  {
-    "timestamp": "00:00:51.99",
     "track_id": 10,
     "zone": "Zone A - Gaming Table",
     "action": "Zone Exit",
-    "dwell_time_sec": 0.33,
+    "dwell_time_sec": 7.67,
     "event_category": "zone_transition"
   }
 ]
